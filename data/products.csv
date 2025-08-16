@@ -1,0 +1,1401 @@
+pid,pname,category,subcategory,brand,base_price
+p100,UltraFlow Wireless Earbuds,Electronics,Audio,SoundWave,79.99
+p101,Men's Performance Polo Shirt,Apparel,Men's Clothing,ActiveFit,34.50
+p102,Organic Arabica Coffee Beans (1kg),Groceries,Beverages,Nature's Brew,18.75
+p103,Smart Stainless Steel Kettle,Home & Kitchen,Small Appliances,KitchenGenius,49.99
+p104,Kids' Adventure Backpack,Kids & Baby,Bags & Luggage,Little Explorers,29.99
+p105,LED Smart Desk Lamp,Home & Kitchen,Lighting,BrightIdeas,55.00
+p106,ProForm Yoga Mat,Sports & Outdoors,Fitness Equipment,ZenFlex,24.95
+p107,Apex Smartwatch Series 5,Electronics,Wearable Technology,TechTime,199.00
+p108,Unisex CloudWalk Running Shoes,Apparel,Footwear,StrideMax,89.99
+p109,Non-Stick Ceramic Frying Pan,Home & Kitchen,Cookware,EcoCook,39.95
+p110,Baby Soft Organic Onesie,Kids & Baby,Baby Apparel,TinyThreads,15.00
+p111,HydroBlast Portable Speaker,Electronics,Audio,AquaSound,65.00
+p112,Women's Boho Floral Dress,Apparel,Women's Clothing,BloomStyle,49.99
+p113,Almond Breeze Unsweetened Milk,Groceries,Dairy & Alternatives,DairyFree,4.29
+p114,CloudNine Memory Foam Pillow,Home & Kitchen,Bedding,DreamRest,32.50
+p115,Summit 4-Person Camping Tent,Sports & Outdoors,Camping Gear,TrailBlazer,149.00
+p116,Phantom Gaming Headset,Electronics,Gaming Accessories,GameAudio,89.99
+p117,Men's Executive Dress Shirt,Apparel,Men's Clothing,EliteWear,45.00
+p118,Organic Quinoa Grain (500g),Groceries,Grains & Pasta,PureHarvest,9.50
+p119,PowerBlend Countertop Blender,Home & Kitchen,Small Appliances,SmoothiePro,75.00
+p120,Toddler Shape Sorter Blocks,Kids & Baby,Toys,EduPlay,19.99
+p121,LumiSmart Wi-Fi Light Bulb,Home & Kitchen,Smart Home,ConnectHome,12.99
+p122,Resistance Loop Band Set,Sports & Outdoors,Fitness Accessories,FitGear,17.99
+p123,ErgoGlide Wireless Mouse,Electronics,Computer Peripherals,PrecisionTech,29.99
+p124,Women's High-Waisted Leggings,Apparel,Activewear,FlexFit,38.00
+p125,Premium Extra Virgin Olive Oil,Groceries,Oils & Vinegars,GourmetHarvest,22.00
+p126,Compact Hand Mixer,Home & Kitchen,Small Appliances,BakeEase,28.50
+p127,The Magical Treehouse (Children's Book),Books,Kids' Books,StoryTime,9.99
+p128,Foldable Outdoor Chair,Sports & Outdoors,Camping Furniture,CampComfort,35.00
+p129,SpeedyGo 1TB Portable SSD,Electronics,Storage Devices,DataFlow,119.00
+p130,Men's Fleece Hoodie,Apparel,Men's Clothing,UrbanComfort,59.99
+p131,Raw Manuka Honey (250g),Groceries,Sweeteners,SweetNectar,25.00
+p132,Elegant Cutlery Set (16-piece),Home & Kitchen,Tableware,DineStyle,42.00
+p133,ErgoBaby Omni 360 Carrier,Kids & Baby,Baby Gear,ComfyBaby,179.00
+p134,Smart Home Energy Monitor,Home & Kitchen,Smart Home,EcoSense,69.99
+p135,Adjustable Dumbbell Set (5-50lbs),Sports & Outdoors,Strength Training,IronStrong,249.00
+p136,AcoustiClear Noise Cancelling Headphones,Electronics,Audio,PureSound,129.00
+p137,Women's Puffer Winter Coat,Apparel,Outerwear,WarmWear,99.00
+p138,Premium Basmati Rice (2kg),Groceries,Grains & Pasta,GoldenGrain,12.50
+p139,Digital Air Fryer (5L),Home & Kitchen,Small Appliances,CrispyFry,89.00
+p140,STEM Robot Building Kit,Kids & Baby,Educational Toys,FutureTech,49.99
+p141,Solar Pathway Lights (4-pack),Home & Garden,Outdoor Lighting,GardenGlow,30.00
+p142,Voyager 60L Hiking Backpack,Sports & Outdoors,Hiking Gear,PeakAdventures,79.99
+p143,SecureVault 64GB USB Drive,Electronics,Storage Devices,DataGuard,15.99
+p144,Men's Classic Slim Jeans,Apparel,Men's Clothing,DenimWorks,55.00
+p145,Organic Black Chia Seeds,Groceries,Superfoods,HealthySeeds,8.99
+p146,Glass Meal Prep Containers (5-pack),Home & Kitchen,Food Storage,FreshKeep,27.00
+p147,Infant SafeRide Car Seat,Kids & Baby,Car Seats,SafeJourney,189.00
+p148,VideoGuard Smart Doorbell,Home & Kitchen,Home Security,SecureEntry,149.00
+p149,SpeedJump Adjustable Jump Rope,Sports & Outdoors,Cardio Equipment,CardioPro,14.99
+p150,ActionCam 4K Ultra HD,Electronics,Cameras,GoPro,299.00
+p151,Women's Casual Linen Blouse,Apparel,Tops,EverydayChic,39.99
+p152,Whole Wheat Penne Pasta,Groceries,Grains & Pasta,PastaPerfect,3.50
+p153,ChefMaster Stand Mixer,Home & Kitchen,Small Appliances,BakePro,199.00
+p154,Kids' Ultimate Art Set,Kids & Baby,Crafts,CreativeKids,24.99
+p155,Modern Ceramic Plant Pot,Home & Garden,Gardening,GreenThumb,18.00
+p156,AeroFlow Cycling Helmet,Sports & Outdoors,Cycling Gear,BikeSafe,65.00
+p157,MyBook 2TB External HDD,Electronics,Storage Devices,StorageSolutions,79.99
+p158,Men's Performance Polo Shirt,Apparel,Men's Clothing,SportStyle,38.00
+p159,Organic Grade A Maple Syrup,Groceries,Sweeteners,ForestGold,16.00
+p160,Non-Stick Silicone Baking Mat,Home & Kitchen,Bakeware,BakeMaster,11.99
+p161,Pampers Swaddlers Diapers (Size 3),Kids & Baby,Diapers,Pampers,28.00
+p162,EcoComfort Smart Thermostat,Home & Kitchen,Smart Home,ClimateControl,129.00
+p163,High-Density Yoga Blocks (2-pack),Sports & Outdoors,Yoga Accessories,ZenFlow,19.99
+p164,CineBeam Portable Projector,Electronics,Home Theater,MovieNights,249.00
+p165,Women's Soft Knit Sweater,Apparel,Sweaters & Cardigans,CozyKnits,59.00
+p166,Organic Canned Black Beans,Groceries,Canned Goods,FarmFresh,2.50
+p167,NutriAir Fryer (6 Quart),Home & Kitchen,Small Appliances,HealthyKitchen,99.00
+p168,The Big Book of Bedtime Stories,Books,Kids' Books,DreamRead,14.99
+p169,FlexiGarden Expandable Hose,Home & Garden,Gardening Tools,WaterWorks,45.00
+p170,HydraBelt Running Belt,Sports & Outdoors,Running Accessories,RunFit,26.00
+p171,ErgoType Wireless Keyboard & Mouse,Electronics,Computer Peripherals,WorkSmart,49.99
+p172,Men's Leather Oxford Shoes,Apparel,Footwear,Gentleman'sStride,85.00
+p173,All-Natural Creamy Peanut Butter,Groceries,Spreads,NuttyDelight,6.50
+p174,Belgian Waffle Maker,Home & Kitchen,Small Appliances,BreakfastClub,39.99
+p175,Toddler Booster Feeding Seat,Kids & Baby,Feeding,EatSafe,34.99
+p176,BodyMetrics Smart Scale,Electronics,Health & Fitness,HealthTrack,79.00
+p177,Deep Tissue Foam Roller,Sports & Outdoors,Recovery,MuscleEase,21.99
+p178,AeroFly Drone with 4K Camera,Electronics,Drones,SkyView,399.00
+p179,Women's Classic Denim Jacket,Apparel,Outerwear,DenimStyle,69.00
+p180,Dark Roast Ground Coffee (340g),Groceries,Beverages,MorningJolt,11.50
+p181,KitchenAid Artisan Stand Mixer,Home & Kitchen,Small Appliances,KitchenAid,329.00
+p182,Mega Blocks Building Set,Kids & Baby,Toys,BlockBuilders,29.99
+p183,HomeGuard Indoor Camera,Home & Kitchen,Home Security,SecureHome,79.00
+p184,Power Resistance Bands (Set of 5),Sports & Outdoors,Fitness Accessories,StrongFit,22.99
+p185,Ultrawide Gaming Monitor (34-inch),Electronics,Monitors,GameVision,499.00
+p186,Men's Quick-Dry Swim Trunks,Apparel,Swimwear,AquaWear,28.00
+p187,Organic Apple Cider Vinegar (500ml),Groceries,Condiments,PureVinegar,7.99
+p188,InstantPot Duo Pressure Cooker (6-Qt),Home & Kitchen,Cookware,InstantPot,99.99
+p189,ErgoFit Baby Carrier,Kids & Baby,Baby Gear,CarryComfort,129.00
+p190,Smart LED Light Strip (5m),Home & Kitchen,Smart Home,MoodLighting,35.00
+p191,ProGrip Workout Gloves,Sports & Outdoors,Weightlifting,LiftStrong,19.99
+p192,PocketPrint Portable Photo Printer,Electronics,Printers,SnapPrint,119.00
+p193,Women's Comfort Sandals,Apparel,Footwear,SummerStep,39.99
+p194,Organic Rolled Oats (1kg),Groceries,Breakfast Cereals,WholesomeGrains,5.99
+p195,OralB Electric Toothbrush,Health & Personal Care,Oral Care,OralB,69.99
+p196,Kids' Pop-Up Play Tent,Kids & Baby,Outdoor Play,FunZone,45.00
+p197,Smart Sprinkler System Controller,Home & Garden,Smart Home,WaterWise,179.00
+p198,Vibrating Foam Roller,Sports & Outdoors,Recovery,TheraRoll,49.99
+p199,Portable Power Bank (20000mAh),Electronics,Mobile Accessories,ChargeMax,39.99
+p200,Women's Yoga Pants,Apparel,Activewear,YogaFlow,32.00
+p201,Gluten-Free Pasta,Groceries,Grains & Pasta,FreeFrom,4.50
+p202,Digital Kitchen Scale,Home & Kitchen,Kitchenware,PreciseMeasure,25.00
+p203,Baby Swaddle Blanket Set,Kids & Baby,Baby Apparel,SnuggleBundles,22.00
+p204,Wireless Charging Pad,Electronics,Mobile Accessories,FastCharge,19.99
+p205,Men's Casual Sneakers,Apparel,Footwear,UrbanStride,65.00
+p206,Organic Green Lentils,Groceries,Grains & Pasta,EarthHarvest,7.00
+p207,Silicone Spatula Set,Home & Kitchen,Bakeware,BakeEssentials,14.00
+p208,Kids' Drawing Easel,Kids & Baby,Crafts,ArtisticKids,35.00
+p209,Outdoor String Lights,Home & Garden,Outdoor Lighting,FestiveGlow,28.00
+p210,Fitness Tracker Watch,Electronics,Wearable Technology,FitPulse,89.00
+p211,Women's Fleece Jacket,Apparel,Outerwear,CozyComfort,49.00
+p212,Canned Chickpeas,Groceries,Canned Goods,GoodnessGrains,1.80
+p213,Espresso Machine,Home & Kitchen,Small Appliances,CoffeeMaster,150.00
+p214,Toddler Ride-On Toy,Kids & Baby,Toys,ZoomWheels,55.00
+p215,Smart Light Switch,Home & Kitchen,Smart Home,SwitchOn,29.99
+p216,Exercise Ball,Sports & Outdoors,Fitness Equipment,CoreStrength,20.00
+p217,Bluetooth Car Adapter,Electronics,Audio,DriveConnect,18.00
+p218,Men's Cargo Shorts,Apparel,Men's Clothing,AdventureWear,39.00
+p219,Organic Coconut Oil,Groceries,Oils & Vinegars,TropicalHarvest,13.00
+p220,Ceramic Dinner Plate Set,Home & Kitchen,Tableware,ModernTable,45.00
+p221,Baby Monitor with Camera,Kids & Baby,Baby Gear,SafeView,110.00
+p222,Smart Door Lock,Home & Kitchen,Home Security,KeylessEntry,180.00
+p223,Resistance Bands with Handles,Sports & Outdoors,Strength Training,PowerBands,30.00
+p224,Portable Bluetooth Keyboard,Electronics,Computer Peripherals,TypeAnywhere,40.00
+p225,Women's Maxi Skirt,Apparel,Women's Clothing,FlowyFashion,42.00
+p226,Organic Tomato Paste,Groceries,Canned Goods,GardenFresh,3.00
+p227,Electric Griddle,Home & Kitchen,Small Appliances,BreakfastPro,55.00
+p228,Kids' Science Experiment Kit,Kids & Baby,Educational Toys,DiscoveryLab,38.00
+p229,Indoor Herb Garden Kit,Home & Garden,Gardening,GreenThumb,25.00
+p230,Waterproof Dry Bag,Sports & Outdoors,Camping Gear,AdventureGear,22.00
+p231,USB-C to HDMI Adapter,Electronics,Computer Peripherals,DisplayLink,16.00
+p232,Men's Dress Socks (5-pack),Apparel,Men's Clothing,SockStyle,15.00
+p233,Organic Agave Nectar,Groceries,Sweeteners,NaturalSweet,9.00
+p234,Silicone Oven Mitts,Home & Kitchen,Bakeware,HeatGuard,12.00
+p235,Baby Wipes (Sensitive Skin),Kids & Baby,Diapers,PureWipe,10.00
+p236,Smart Home Hub,Home & Kitchen,Smart Home,CentralControl,199.00
+p237,Pilates Ring,Sports & Outdoors,Fitness Accessories,CoreSculpt,18.00
+p238,Portable DVD Player,Electronics,Home Theater,MovieOnGo,75.00
+p239,Women's Cardigan Sweater,Apparel,Sweaters & Cardigans,SoftTouch,48.00
+p240,Canned Tuna in Water,Groceries,Canned Goods,OceanCatch,2.20
+p241,Slow Cooker (6 Quart),Home & Kitchen,Small Appliances,CrockPot,65.00
+p242,Children's Atlas,Books,Kids' Books,WorldExplorer,16.00
+p243,Garden Hand Tools Set,Home & Garden,Gardening Tools,DigIt,30.00
+p244,Running Armband for Phone,Sports & Outdoors,Running Accessories,ArmFit,13.00
+p245,Gaming Mouse Pad (Large),Electronics,Gaming Accessories,GameSurface,20.00
+p246,Men's Athletic Shorts,Apparel,Activewear,SportFlex,29.00
+p247,Organic Apple Sauce,Groceries,Spreads,FruityPure,4.00
+p248,Sandwich Maker,Home & Kitchen,Small Appliances,QuickBite,27.00
+p249,Toddler Training Potty,Kids & Baby,Feeding,PottyTrain,25.00
+p250,Smart Body Fat Scale,Electronics,Health & Fitness,BodySense,60.00
+p251,Massage Ball Set,Sports & Outdoors,Recovery,ReliefSphere,15.00
+p252,Mini Projector,Electronics,Home Theater,PocketCinema,120.00
+p253,Women's Rain Jacket,Apparel,Outerwear,WeatherGuard,75.00
+p254,Decaf Ground Coffee,Groceries,Beverages,CalmBrew,10.00
+p255,Food Processor,Home & Kitchen,Small Appliances,ChopMaster,85.00
+p256,Kids' Play Dough Set,Kids & Baby,Toys,DoughFun,17.00
+p257,Outdoor Security Camera,Home & Kitchen,Home Security,WatchGuard,130.00
+p258,Yoga Mat Cleaner,Sports & Outdoors,Yoga Accessories,CleanMat,9.00
+p259,Gaming Keyboard (Mechanical),Electronics,Computer Peripherals,ClickyKeys,79.00
+p260,Men's Board Shorts,Apparel,Swimwear,BeachBound,32.00
+p261,Organic Balsamic Vinegar,Groceries,Condiments,ItalianEssence,14.00
+p262,Electric Pressure Cooker,Home & Kitchen,Cookware,QuickCook,110.00
+p263,Baby Bouncer Seat,Kids & Baby,Baby Gear,HappyBouncer,60.00
+p264,Smart Power Strip,Home & Kitchen,Smart Home,MultiPlug,40.00
+p265,Weightlifting Belt,Sports & Outdoors,Weightlifting,LiftSafe,25.00
+p266,Instant Camera,Electronics,Cameras,SnapShot,99.00
+p267,Women's Denim Shorts,Apparel,Bottoms,SummerDenim,35.00
+p268,Organic Brown Rice,Groceries,Grains & Pasta,HealthyGrains,6.50
+p269,Electric Toothbrush Heads (4-pack),Health & Personal Care,Oral Care,BrushClean,20.00
+p270,Kids' Sandbox,Kids & Baby,Outdoor Play,SandFun,70.00
+p271,Smart Garden Sensor,Home & Garden,Smart Home,PlantMonitor,50.00
+p272,Camping Lantern,Sports & Outdoors,Camping Gear,BrightCamp,20.00
+p273,Portable Photo Scanner,Electronics,Printers,ScanPix,150.00
+p274,Men's Casual Button-Down Shirt,Apparel,Men's Clothing,RelaxedFit,45.00
+p275,Organic Hummus,Groceries,Spreads,DipDelight,5.00
+p276,Electric Skillet,Home & Kitchen,Small Appliances,FryMaster,48.00
+p277,Toddler Playpen,Kids & Baby,Baby Gear,SafePlay,80.00
+p278,Smart Light Bulbs (Color Changing),Home & Kitchen,Smart Home,RainbowLight,25.00
+p279,Dumbbell Rack,Sports & Outdoors,Strength Training,GymOrganizer,60.00
+p280,Gaming Chair,Electronics,Gaming Accessories,ErgoGame,180.00
+p281,Women's Running Shorts,Apparel,Activewear,RunFast,28.00
+p282,Organic Granola,Groceries,Breakfast Cereals,CrunchyStart,8.00
+p283,Water Filter Pitcher,Home & Kitchen,Kitchenware,PureWater,30.00
+p284,Baby Food Maker,Kids & Baby,Feeding,NutriBaby,70.00
+p285,Portable Monitor,Electronics,Monitors,SecondScreen,160.00
+p286,Men's Winter Gloves,Apparel,Accessories,WarmHands,22.00
+p287,Organic Dried Cranberries,Groceries,Superfoods,BerryGood,9.50
+p288,Silicone Food Storage Bags,Home & Kitchen,Food Storage,FreshSeal,18.00
+p289,Kids' Scooter,Kids & Baby,Outdoor Play,ZoomScoot,40.00
+p290,Hiking Poles,Sports & Outdoors,Hiking Gear,TrekSupport,35.00
+p291,USB Microphone,Electronics,Audio,VoiceClarity,55.00
+p292,Women's Ankle Boots,Apparel,Footwear,StylishStride,70.00
+p293,Organic Quinoa Pasta,Groceries,Grains & Pasta,HealthyPasta,5.50
+p294,Electric Toothpaste Dispenser,Health & Personal Care,Oral Care,CleanSmile,15.00
+p295,Kids' Building Blocks (Large Set),Kids & Baby,Toys,MegaBuild,45.00
+p296,Smart Home Security Camera (Outdoor),Home & Kitchen,Home Security,PerimeterGuard,160.00
+p297,Yoga Wheel,Sports & Outdoors,Yoga Accessories,FlexiWheel,28.00
+p298,VR Headset,Electronics,Gaming Accessories,ImmersiveVR,299.00
+p299,Men's Winter Jacket,Apparel,Outerwear,ColdProof,110.00
+p300,Ultra-Thin Laptop Sleeve,Electronics,Computer Accessories,SleekGuard,25.99
+p301,Women's Knit Beanie,Apparel,Accessories,WarmHead,18.00
+p302,Organic Whole Grain Bread,Groceries,Baked Goods,DailyLoaf,4.75
+p303,Compact Toaster Oven,Home & Kitchen,Small Appliances,ToastMaster,65.00
+p304,Baby Activity Gym,Kids & Baby,Toys,PlayTime,49.99
+p305,Smart Plug with Energy Monitoring,Home & Kitchen,Smart Home,PowerSense,15.99
+p306,Adjustable Ankle Weights (Set),Sports & Outdoors,Fitness Accessories,LegFit,22.00
+p307,Wireless Charging Stand,Electronics,Mobile Accessories,ChargeUp,29.99
+p308,Men's Slim Fit Chinos,Apparel,Men's Clothing,ModernStyle,48.00
+p309,Organic Maple Pecan Granola,Groceries,Breakfast Cereals,NuttyCrunch,9.25
+p310,Stainless Steel Water Bottle (1L),Home & Kitchen,Kitchenware,HydroFlow,19.99
+p311,Baby Bath Tub,Kids & Baby,Baby Gear,SplashTime,30.00
+p312,Portable Handheld Fan,Electronics,Personal Care,CoolBreeze,12.00
+p313,Women's Casual Blouse,Apparel,Tops,EverydayWear,36.00
+p314,Canned Diced Tomatoes,Groceries,Canned Goods,ItalianStaple,1.50
+p315,Electric Kettle with Temperature Control,Home & Kitchen,Small Appliances,TempBrew,59.99
+p316,Kids' Play Kitchen Set,Kids & Baby,Toys,LittleChef,75.00
+p317,Smart Home Security Hub,Home & Kitchen,Home Security,CentralGuard,249.00
+p318,Foam Yoga Blocks (2-pack),Sports & Outdoors,Yoga Accessories,FlexiBlocks,16.00
+p319,Portable Projector Screen,Electronics,Home Theater,BigScreen,85.00
+p320,Men's Winter Boots,Apparel,Footwear,SnowStride,89.00
+p321,Organic Green Tea Bags (100ct),Groceries,Beverages,ZenTea,8.50
+p322,Robot Vacuum Cleaner,Home & Kitchen,Small Appliances,CleanBot,299.00
+p323,Children's Storybook Collection,Books,Kids' Books,StoryTreasures,25.00
+p324,Gardening Gloves,Home & Garden,Gardening Tools,GreenHands,10.00
+p325,Running Headband,Sports & Outdoors,Running Accessories,SweatStop,9.00
+p326,USB-C Hub Multiport Adapter,Electronics,Computer Peripherals,ConnectAll,39.99
+p327,Women's Denim Jacket,Apparel,Outerwear,ClassicDenim,68.00
+p328,Organic Peanut Butter (Crunchy),Groceries,Spreads,NuttyCrunch,7.00
+p329,Electric Hand Mixer,Home & Kitchen,Small Appliances,MixMaster,35.00
+p330,Toddler Learning Tablet,Kids & Baby,Educational Toys,SmartKids,59.99
+p331,Camping Hammock,Sports & Outdoors,Camping Gear,RelaxOutdoors,40.00
+p332,Wireless Earbuds with Charging Case,Electronics,Audio,SoundPods,49.99
+p333,Men's Athletic Socks (6-pack),Apparel,Accessories,SportSocks,12.00
+p334,Organic Coconut Milk (Canned),Groceries,Dairy & Alternatives,TropicalDelight,3.50
+p335,Non-Stick Grill Pan,Home & Kitchen,Cookware,GrillMaster,32.00
+p336,Baby Changing Pad,Kids & Baby,Baby Gear,ComfyChange,28.00
+p337,Smart Home Lighting Kit,Home & Kitchen,Smart Home,BrightConnect,89.00
+p338,Resistance Band Set (Heavy),Sports & Outdoors,Strength Training,ProResistance,28.00
+p339,Portable Power Station,Electronics,Power & Batteries,PowerHouse,199.00
+p340,Women's Winter Scarf,Apparel,Accessories,WarmWrap,25.00
+p341,Organic Black Beans (Dried),Groceries,Grains & Pasta,FarmFresh,4.00
+p342,Multi-Cooker (8-in-1),Home & Kitchen,Small Appliances,VersaCook,119.00
+p343,Kids' Art Easel with Storage,Kids & Baby,Crafts,ArtStation,45.00
+p344,Outdoor Solar Lights (6-pack),Home & Garden,Outdoor Lighting,SunGlow,35.00
+p345,Trail Running Shoes (Men's),Sports & Outdoors,Footwear,TrailStride,95.00
+p346,External Hard Drive (4TB),Electronics,Storage Devices,DataVault,149.00
+p347,Men's Polo Shirt (Classic Fit),Apparel,Men's Clothing,TimelessStyle,30.00
+p348,Organic Whole Wheat Flour (2kg),Groceries,Baking Supplies,BakeHealthy,6.00
+p349,Digital Food Thermometer,Home & Kitchen,Kitchenware,TempCheck,15.00
+p350,Baby Play Mat,Kids & Baby,Toys,SoftPlay,39.00
+p351,Smart Home Security System,Home & Kitchen,Home Security,SecureGuard,349.00
+p352,Adjustable Kettlebell (10-40lbs),Sports & Outdoors,Strength Training,IronCore,129.00
+p353,Gaming Mouse (RGB),Electronics,Gaming Accessories,LightSpeed,59.99
+p354,Women's Active Shorts,Apparel,Activewear,SportyFit,25.00
+p355,Organic Dried Apricots,Groceries,Dried Fruit,SunSweet,10.00
+p356,Ceramic Baking Dish Set,Home & Kitchen,Bakeware,OvenSafe,38.00
+p357,Toddler Learning Walker,Kids & Baby,Baby Gear,FirstSteps,45.00
+p358,Smart Water Leak Detector,Home & Kitchen,Smart Home,AquaGuard,30.00
+p359,Foam Roller (Long),Sports & Outdoors,Recovery,DeepRoll,28.00
+p360,Portable Bluetooth Speaker,Electronics,Audio,SoundBlast,55.00
+p361,Men's Casual T-Shirt (3-pack),Apparel,Men's Clothing,EverydayTee,29.00
+p362,Organic Apple Cider Vinegar Gummies,Health & Personal Care,Vitamins & Supplements,VitaGlow,19.99
+p363,Electric Toothbrush (Sonic),Health & Personal Care,Oral Care,SonicClean,89.00
+p364,Kids' Scooter with LED Wheels,Kids & Baby,Outdoor Play,FlashScoot,55.00
+p365,Smart Plant Pot,Home & Garden,Gardening,BloomSense,40.00
+p366,Camping Chair (Compact),Sports & Outdoors,Camping Furniture,MiniCamp,28.00
+p367,Wireless Gaming Headset,Electronics,Gaming Accessories,GameComms,110.00
+p368,Women's Winter Leggings,Apparel,Activewear,WarmFlex,42.00
+p369,Organic Coconut Sugar,Groceries,Sweeteners,SweetPalm,11.00
+p370,Glass Food Storage Containers (3-pack),Home & Kitchen,Food Storage,EcoStorage,25.00
+p371,Baby High Chair,Kids & Baby,Feeding,DineSafe,85.00
+p372,Smart Home Camera (Indoor),Home & Kitchen,Home Security,IndoorWatch,65.00
+p373,Resistance Tube Set,Sports & Outdoors,Fitness Equipment,TubeFit,35.00
+p374,Portable SSD (2TB),Electronics,Storage Devices,SpeedyDrive,189.00
+p375,Men's Casual Jeans (Straight Fit),Apparel,Men's Clothing,ComfortDenim,58.00
+p376,Organic Whole Cashews,Groceries,Nuts & Seeds,NuttyGoodness,15.00
+p377,Digital Kitchen Scale (Precision),Home & Kitchen,Kitchenware,AccuScale,30.00
+p378,Kids' Building Blocks (Magnetic),Kids & Baby,Toys,MagnaBuild,65.00
+p379,Outdoor Patio Umbrella,Home & Garden,Patio Furniture,ShadeMaster,99.00
+p380,Running Backpack (Hydration Compatible),Sports & Outdoors,Running Accessories,HydroPack,45.00
+p381,USB-C Docking Station,Electronics,Computer Peripherals,WorkHub,79.00
+p382,Women's Summer Dress,Apparel,Women's Clothing,SunDress,45.00
+p383,Organic Black Tea (Loose Leaf),Groceries,Beverages,PremiumBrew,12.00
+p384,Electric Waffle Maker (Belgian),Home & Kitchen,Small Appliances,WafflePro,45.00
+p385,Toddler Potty Training Seat,Kids & Baby,Feeding,EasyPotty,20.00
+p386,Smart Light Strip (RGB),Home & Kitchen,Smart Home,ColorFlow,45.00
+p387,Workout Bench (Adjustable),Sports & Outdoors,Strength Training,GymPro,179.00
+p388,Gaming Monitor (27-inch-144Hz),Electronics,Monitors,SmoothPlay,299.00
+p389,Men's Swim Shorts (Patterned),Apparel,Swimwear,TropicalSwim,30.00
+p390,Organic Chia Seed Pudding Mix,Groceries,Breakfast Cereals,HealthyStart,7.50
+p391,Water Filter Pitcher (Large),Home & Kitchen,Kitchenware,BigPour,35.00
+p392,Baby Bottle Sterilizer,Kids & Baby,Feeding,CleanBottle,60.00
+p393,Portable Photo Printer (Mini),Electronics,Printers,PocketSnap,89.00
+p394,Women's Casual Sneakers,Apparel,Footwear,ComfyWalk,55.00
+p395,Organic Pasta Sauce (Marinara),Groceries,Condiments,SauceChef,4.50
+p396,Electric Shaver (Men's),Health & Personal Care,Personal Appliances,SmoothShave,70.00
+p397,Kids' Art Supplies Kit,Kids & Baby,Crafts,ArtisticFun,29.99
+p398,Smart Home Security Camera (Pan/Tilt),Home & Kitchen,Home Security,360View,99.00
+p399,Resistance Bands (Fabric Loop Set),Sports & Outdoors,Fitness Accessories,BootyBands,24.99
+p400,Portable Charger (10000mAh),Electronics,Mobile Accessories,PocketPower,24.99
+p401,Women's Active Tank Top,Apparel,Activewear,CoolFit,20.00
+p402,Gluten-Free Bread Mix,Groceries,Baking Supplies,BakeFree,6.50
+p403,Digital Meat Thermometer,Home & Kitchen,Kitchenware,RoastPerfect,19.99
+p404,Baby Sleep Sack,Kids & Baby,Baby Apparel,DreamSleep,28.00
+p405,Wireless Mouse (Ergonomic),Electronics,Computer Peripherals,ComfortClick,24.00
+p406,Men's Dress Shoes (Derby),Apparel,Footwear,FormalStride,75.00
+p407,Organic Lentil Soup (Canned),Groceries,Canned Goods,HeartySoup,3.20
+p408,Silicone Baking Molds (Muffin),Home & Kitchen,Bakeware,MuffinMagic,10.00
+p409,Kids' Board Games,Kids & Baby,Toys,FamilyFun,25.00
+p410,Outdoor Solar String Lights,Home & Garden,Outdoor Lighting,PatioGlow,32.00
+p411,Fitness Smartwatch,Electronics,Wearable Technology,HealthSense,129.00
+p412,Women's Puffer Vest,Apparel,Outerwear,LightWarmth,55.00
+p413,Canned Green Beans,Groceries,Canned Goods,VeggieHarvest,1.70
+p414,Single Serve Coffee Maker,Home & Kitchen,Small Appliances,QuickBrew,70.00
+p415,Toddler Push Toy,Kids & Baby,Toys,WalkAlong,30.00
+p416,Smart Home Motion Sensor,Home & Kitchen,Smart Home,MotionDetect,18.00
+p417,Yoga Mat Bag,Sports & Outdoors,Yoga Accessories,MatCarry,12.00
+p418,Bluetooth Speaker (Waterproof),Electronics,Audio,AquaBeat,75.00
+p419,Men's Hiking Pants,Apparel,Men's Clothing,TrailPants,65.00
+p420,Organic Balsamic Glaze,Groceries,Condiments,GourmetDrizzle,9.00
+p421,Stainless Steel Mixing Bowl Set,Home & Kitchen,Kitchenware,MixPro,30.00
+p422,Baby Carrier (Wrap Style),Kids & Baby,Baby Gear,SnuggleWrap,49.00
+p423,Smart Home Door/Window Sensor,Home & Kitchen,Home Security,EntryGuard,22.00
+p424,Medicine Ball (10lb),Sports & Outdoors,Strength Training,CoreBall,38.00
+p425,Portable USB Fan,Electronics,Personal Care,DeskBreeze,9.00
+p426,Women's Knit Dress,Apparel,Women's Clothing,ComfortDress,52.00
+p427,Organic Chickpea Pasta,Groceries,Grains & Pasta,GrainFreePasta,5.00
+p428,Electric Crepe Maker,Home & Kitchen,Small Appliances,CrepeChef,35.00
+p429,Kids' Science Kit (Chemistry),Kids & Baby,Educational Toys,ChemLab,45.00
+p430,Garden Hose Reel,Home & Garden,Gardening Tools,HoseTidy,50.00
+p431,Running Hydration Vest,Sports & Outdoors,Running Accessories,RaceVest,60.00
+p432,USB-C to USB-A Adapter (2-pack),Electronics,Computer Peripherals,UniversalConnect,8.00
+p433,Men's Boxer Briefs (3-pack),Apparel,Underwear,ComfyBriefs,20.00
+p434,Organic Coconut Flour (500g),Groceries,Baking Supplies,BakeWise,7.00
+p435,Silicone Baking Cups (12-pack),Home & Kitchen,Bakeware,CupcakeJoy,8.00
+p436,Baby Diaper Pail,Kids & Baby,Diapers,OdorLock,40.00
+p437,Smart Home Smoke Detector,Home & Kitchen,Home Security,SafeGuard,60.00
+p438,Balance Board,Sports & Outdoors,Fitness Equipment,SteadyFeet,25.00
+p439,Portable Bluetooth Earbuds,Electronics,Audio,TinySound,35.00
+p440,Women's Rain Boots,Apparel,Footwear,PuddleJumper,45.00
+p441,Organic Whole Wheat Pasta,Groceries,Grains & Pasta,HeartyPasta,3.80
+p442,Electric Toothbrush (Kids'),Health & Personal Care,Oral Care,KidsBrush,30.00
+p443,Kids' Art Smock,Kids & Baby,Crafts,MessFreeArt,12.00
+p444,Smart Home Video Doorbell (Wireless),Home & Kitchen,Home Security,RingView,199.00
+p445,Resistance Bands with Door Anchor,Sports & Outdoors,Strength Training,DoorGym,30.00
+p446,Gaming Headset Stand,Electronics,Gaming Accessories,HeadsetRest,20.00
+p447,Men's Swim Trunks (Solid),Apparel,Swimwear,ClassicSwim,25.00
+p448,Organic Dried Mango Slices,Groceries,Dried Fruit,TropicalTreat,11.00
+p449,Glass Food Storage Jars (Set),Home & Kitchen,Food Storage,JarStorage,22.00
+p450,Toddler Learning Tower,Kids & Baby,Baby Gear,KitchenHelper,99.00
+p451,Smart Home Thermostat (Learning),Home & Kitchen,Smart Home,NestClimate,249.00
+p452,Adjustable Dumbbell (Single),Sports & Outdoors,Strength Training,FlexiWeight,89.00
+p453,Gaming Keyboard (RGB Mechanical),Electronics,Computer Peripherals,ChromaKeys,99.00
+p454,Women's Active Leggings (Pocket),Apparel,Activewear,PocketFit,42.00
+p455,Organic Almond Butter,Groceries,Spreads,NuttySmooth,9.00
+p456,Ceramic Knife Set (3-piece),Home & Kitchen,Kitchenware,SharpEdge,40.00
+p457,Baby Playard,Kids & Baby,Baby Gear,SafeZone,120.00
+p458,Portable Charger (20000mAh Fast Charge),Electronics,Mobile Accessories,PowerPro,49.99
+p459,Men's Casual Hoodie (Zip-Up),Apparel,Men's Clothing,ZipComfort,65.00
+p460,Organic Coconut Chips,Groceries,Snacks,TropicalSnack,6.00
+p461,Stainless Steel Frying Pan,Home & Kitchen,Cookware,ProFry,45.00
+p462,Kids' Art Desk,Kids & Baby,Crafts,CreativeSpace,55.00
+p463,Outdoor Patio Heater,Home & Garden,Patio Furniture,WarmPatio,150.00
+p464,Running Vest (Lightweight),Sports & Outdoors,Running Accessories,LightVest,35.00
+p465,USB Webcam (1080p),Electronics,Computer Peripherals,ClearView,49.99
+p466,Women's Loafers,Apparel,Footwear,CasualComfort,60.00
+p467,Organic Brown Sugar,Groceries,Sweeteners,SweetBrown,5.00
+p468,Electric Wine Opener,Home & Kitchen,Kitchenware,WineEase,25.00
+p469,Toddler Safety Gate,Kids & Baby,Baby Gear,SecureGate,35.00
+p470,Smart Home Air Quality Monitor,Home & Kitchen,Smart Home,PureAir,79.00
+p471,Pull-Up Bar (Doorway),Sports & Outdoors,Strength Training,DoorGym,30.00
+p472,Portable Bluetooth Speaker (Mini),Electronics,Audio,PocketSound,29.99
+p473,Men's Dress Shirt (Non-Iron),Apparel,Men's Clothing,CrispLook,50.00
+p474,Organic Coffee Pods (Compatible),Groceries,Beverages,EcoPods,18.00
+p475,Slow Juicer,Home & Kitchen,Small Appliances,FreshJuice,130.00
+p476,Children's Picture Books (Set),Books,Kids' Books,StorySet,20.00
+p477,Garden Kneeler with Handles,Home & Garden,Gardening Tools,KneelComfort,25.00
+p478,Jump Rope (Weighted),Sports & Outdoors,Cardio Equipment,HeavyJump,19.99
+p479,Wireless Charging Car Mount,Electronics,Mobile Accessories,CarCharge,35.00
+p480,Women's Active Hoodie,Apparel,Activewear,SportyHoodie,55.00
+p481,Organic Gluten-Free Oats,Groceries,Breakfast Cereals,GFGrains,6.99
+p482,Electric Kettle (Glass),Home & Kitchen,Small Appliances,GlassBrew,45.00
+p483,Baby Playpen (Large),Kids & Baby,Baby Gear,MaxiPlay,150.00
+p484,Smart Home Lighting Starter Kit,Home & Kitchen,Smart Home,HueStart,99.00
+p485,Yoga Strap (Cotton),Sports & Outdoors,Yoga Accessories,StretchyStrap,10.00
+p486,Portable Monitor (15.6-inch),Electronics,Monitors,TravelScreen,180.00
+p487,Men's Casual Shirt (Flannel),Apparel,Men's Clothing,Lumberjack,40.00
+p488,Organic Dried Figs,Groceries,Dried Fruit,SweetFigs,12.00
+p489,Reusable Produce Bags (Set of 5),Home & Kitchen,Food Storage,EcoBags,10.00
+p490,Kids' Tricycle,Kids & Baby,Outdoor Play,TrikeFun,60.00
+p491,Camping Cookware Set,Sports & Outdoors,Camping Gear,CampChef,70.00
+p492,USB-C to Lightning Cable (Braided),Electronics,Mobile Accessories,DurableCharge,18.00
+p493,Women's Winter Coat (Long),Apparel,Outerwear,MaxiWarm,120.00
+p494,Organic Vegetable Broth,Groceries,Canned Goods,VeggieBase,3.00
+p495,Espresso Coffee Grinder,Home & Kitchen,Small Appliances,GrindMaster,80.00
+p496,Toddler Art Easel (Double-Sided),Kids & Baby,Crafts,DualArt,50.00
+p497,Smart Home Water Sensor,Home & Kitchen,Smart Home,LeakAlert,28.00
+p498,Foam Roller (Compact),Sports & Outdoors,Recovery,MiniRoll,18.00
+p499,Portable Power Bank (5000mAh),Electronics,Mobile Accessories,MiniCharge,15.00
+p500,Women's Running Jacket,Apparel,Activewear,WindRunner,65.00
+p501,Gluten-Free Crackers,Groceries,Snacks,CrispyGF,4.00
+p502,Digital Food Scale,Home & Kitchen,Kitchenware,DietScale,20.00
+p503,Baby Walker (Adjustable),Kids & Baby,Baby Gear,GrowWalker,55.00
+p504,Wireless Charging Pad (Fast Charge),Electronics,Mobile Accessories,SpeedCharge,25.00
+p505,Men's Casual Boots,Apparel,Footwear,RuggedStride,70.00
+p506,Organic Canned Tomatoes (Crushed),Groceries,Canned Goods,CrushedRed,2.50
+p507,Silicone Baking Mat (Large),Home & Kitchen,Bakeware,GiantBake,15.00
+p508,Kids' Play Tunnel,Kids & Baby,Outdoor Play,TunnelFun,30.00
+p509,Outdoor Bistro Set,Home & Garden,Patio Furniture,CafePatio,180.00
+p510,Fitness Tracker (Clip-on),Electronics,Wearable Technology,ClipFit,60.00
+p511,Women's Fleece Vest,Apparel,Outerwear,SoftVest,45.00
+p512,Canned Kidney Beans,Groceries,Canned Goods,BeanHarvest,1.90
+p513,Air Fryer (Compact),Home & Kitchen,Small Appliances,MiniFry,69.00
+p514,Toddler Learning Cube,Kids & Baby,Educational Toys,CubePlay,30.00
+p515,Smart Home Garage Door Opener,Home & Kitchen,Smart Home,GarageConnect,100.00
+p516,Exercise Bands (Loop Set),Sports & Outdoors,Fitness Accessories,LoopFit,15.00
+p517,Bluetooth Headphones (Over-Ear),Electronics,Audio,ComfortSound,89.00
+p518,Men's Dress Pants (Slim Fit),Apparel,Men's Clothing,TailoredFit,60.00
+p519,Organic Honey (Local),Groceries,Sweeteners,LocalSweet,14.00
+p520,Ceramic Coffee Mug Set (4-pack),Home & Kitchen,Tableware,MugLife,28.00
+p521,Baby Playpen (Foldable),Kids & Baby,Baby Gear,FoldNGo,90.00
+p522,Smart Home Carbon Monoxide Detector,Home & Kitchen,Home Security,COSafe,70.00
+p523,Adjustable Jump Rope (Steel Cable),Sports & Outdoors,Cardio Equipment,SpeedCable,18.00
+p524,Portable Bluetooth Speaker (Waterproof),Electronics,Audio,AquaBoom,85.00
+p525,Women's Casual Jacket (Lightweight),Apparel,Outerwear,LightJacket,58.00
+p526,Organic Whole Grain Cereal,Groceries,Breakfast Cereals,MorningFuel,7.00
+p527,Handheld Vacuum Cleaner,Home & Kitchen,Small Appliances,DustBuster,40.00
+p528,Kids' Wooden Puzzle,Kids & Baby,Toys,WoodPuzzle,15.00
+p529,Outdoor String Lights (Solar Powered),Home & Garden,Outdoor Lighting,EcoGlow,38.00
+p530,Hiking Backpack (Daypack),Sports & Outdoors,Hiking Gear,DayTrek,55.00
+p531,USB-C to USB-C Cable (Fast Charge),Electronics,Mobile Accessories,PowerLink,12.00
+p532,Men's Casual Shorts (Chino),Apparel,Men's Clothing,SummerChino,35.00
+p533,Organic Dried Blueberries,Groceries,Dried Fruit,BerrySweet,10.50
+p534,Silicone Pot Holders (2-pack),Home & Kitchen,Bakeware,HeatSafe,9.00
+p535,Baby Teething Toy,Kids & Baby,Baby Gear,TeetheEase,12.00
+p536,Smart Home Leak Detector (Multi-sensor),Home & Kitchen,Home Security,FloodAlert,45.00
+p537,Pilates Ball,Sports & Outdoors,Fitness Equipment,CoreBall,18.00
+p538,Portable Media Player,Electronics,Home Theater,MediaGo,90.00
+p539,Women's Knit Cardigan (Long),Apparel,Sweaters & Cardigans,LongCozy,65.00
+p540,Canned Corn (Sweet),Groceries,Canned Goods,SweetCorn,1.60
+p541,Electric Pressure Cooker (Multi-function),Home & Kitchen,Cookware,SmartCooker,130.00
+p542,Children's Encyclopedia,Books,Kids' Books,KnowledgeQuest,28.00
+p543,Garden Tool Set (Kids'),Home & Garden,Gardening Tools,LittleGardener,20.00
+p544,Running Belt with Water Bottles,Sports & Outdoors,Running Accessories,HydraRun,35.00
+p545,Gaming Mouse (Wired),Electronics,Gaming Accessories,SpeedClick,35.00
+p546,Men's Athletic T-Shirt (Moisture-Wicking),Apparel,Activewear,DryFit,25.00
+p547,Organic Salsa (Mild),Groceries,Condiments,FiestaFlavor,4.00
+p548,Electric Griddle (Large),Home & Kitchen,Small Appliances,FamilyGrill,65.00
+p549,Kids' Art Set (Deluxe),Kids & Baby,Crafts,MasterpieceKit,39.99
+p550,Outdoor Solar Pathway Lights (8-pack),Home & Garden,Outdoor Lighting,PathGlow,45.00
+p551,Fitness Resistance Bands (Fabric),Sports & Outdoors,Fitness Accessories,StrongLoops,29.99
+p552,USB-C to Ethernet Adapter,Electronics,Computer Peripherals,NetConnect,22.00
+p553,Women's Flat Sandals,Apparel,Footwear,SummerFlats,30.00
+p554,Organic Brown Lentils,Groceries,Grains & Pasta,EarthPulse,6.00
+p555,Water Flosser,Health & Personal Care,Oral Care,AquaFloss,49.99
+p556,Kids' Play Tent (Tunnel Combo),Kids & Baby,Outdoor Play,AdventureTent,55.00
+p557,Smart Home Security Camera (Floodlight),Home & Kitchen,Home Security,BrightWatch,220.00
+p558,Yoga Bolster,Sports & Outdoors,Yoga Accessories,SupportPillow,30.00
+p559,VR Gaming Headset,Electronics,Gaming Accessories,RealityVR,399.00
+p560,Men's Bomber Jacket,Apparel,Outerwear,UrbanBomber,75.00
+p561,Organic Whole Coffee Beans (Dark Roast),Groceries,Beverages,BoldBrew,19.00
+p562,Stand Mixer (Compact),Home & Kitchen,Small Appliances,MiniMixer,120.00
+p563,Baby Activity Table,Kids & Baby,Toys,LearnNPlay,65.00
+p564,Smart Home Smart Lock (Keypad),Home & Kitchen,Home Security,CodeEntry,210.00
+p565,Weight Bench (Foldable),Sports & Outdoors,Strength Training,FoldBench,149.00
+p566,Portable Photo Printer (Wireless),Electronics,Printers,MobilePrint,149.00
+p567,Women's Athletic Shorts (Running),Apparel,Activewear,SprintShorts,26.00
+p568,Organic Honey Mustard Dressing,Groceries,Condiments,SweetTang,6.00
+p569,Electric Skillet (Deep),Home & Kitchen,Small Appliances,DeepFryer,55.00
+p570,Toddler Learning Blocks (Soft),Kids & Baby,Toys,SoftBlocks,22.00
+p571,Smart Home Smart Plug (Multi-pack),Home & Kitchen,Smart Home,SmartPack,45.00
+p572,Dumbbell Set (Vinyl Coated),Sports & Outdoors,Strength Training,ColorWeights,75.00
+p573,Gaming Chair (Ergonomic),Electronics,Gaming Accessories,ProGamer,220.00
+p574,Men's Casual Button-Down Shirt (Short Sleeve),Apparel,Men's Clothing,SummerCasual,40.00
+p575,Organic Chia Seeds (Black),Groceries,Superfoods,PowerSeeds,9.00
+p576,Water Filter Pitcher (Slim),Home & Kitchen,Kitchenware,SlimPour,25.00
+p577,Baby Food Storage Containers,Kids & Baby,Feeding,FreshMeals,18.00
+p578,Portable Monitor (Touchscreen),Electronics,Monitors,TouchScreenGo,250.00
+p579,Women's Winter Gloves,Apparel,Accessories,SnowHands,25.00
+p580,Organic Dried Cranberry & Nut Mix,Groceries,Snacks,TrailMix,10.00
+p581,Silicone Food Storage Bags (Gallon),Home & Kitchen,Food Storage,LargeFresh,25.00
+p582,Kids' Balance Bike,Kids & Baby,Outdoor Play,BalanceRide,70.00
+p583,Hiking Boots (Men's),Sports & Outdoors,Footwear,TrailBlazers,110.00
+p584,USB-C to DisplayPort Cable,Electronics,Computer Peripherals,ProDisplay,20.00
+p585,Women's Ankle Socks (6-pack),Apparel,Accessories,NoShowSocks,10.00
+p586,Organic Gluten-Free Pasta Sauce,Groceries,Condiments,GFSauce,5.00
+p587,Electric Toothbrush Replacement Heads (2-pack),Health & Personal Care,Oral Care,BrushFresh,15.00
+p588,Kids' Play Mat (Large),Kids & Baby,Outdoor Play,GiantPlay,80.00
+p589,Smart Home Security Camera (Indoor Pan/Tilt),Home & Kitchen,Home Security,Indoor360,85.00
+p590,Yoga Wheel (Cork),Sports & Outdoors,Yoga Accessories,EcoWheel,35.00
+p591,Gaming Laptop (High Performance),Electronics,Laptops,GameBeast,1500.00
+p592,Men's Winter Parka,Apparel,Outerwear,ArcticWarmth,180.00
+p593,Organic Fair Trade Coffee (Ground),Groceries,Beverages,EthicalBrew,15.00
+p594,Food Processor (Mini),Home & Kitchen,Small Appliances,MiniChop,55.00
+p595,Baby Activity Walker,Kids & Baby,Baby Gear,WalkNPlay,60.00
+p596,Smart Home Smart Thermostat (Basic),Home & Kitchen,Smart Home,TempControl,99.00
+p597,Exercise Bike (Stationary),Sports & Outdoors,Cardio Equipment,SpinCycle,250.00
+p598,Bluetooth Car Adapter (Hands-Free),Electronics,Audio,TalkDrive,25.00
+p599,Men's Cargo Shorts (Ripstop),Apparel,Men's Clothing,RuggedCargo,45.00
+p600,Organic Olive Oil (Light),Groceries,Oils & Vinegars,LightHarvest,18.00
+p601,Ceramic Bakeware Set,Home & Kitchen,Bakeware,BakeBeauty,55.00
+p602,Baby Monitor (Audio Only),Kids & Baby,Baby Gear,ListenSafe,50.00
+p603,Smart Home Doorbell (Audio Only),Home & Kitchen,Home Security,AudioEntry,70.00
+p604,Resistance Bands (Long Loop),Sports & Outdoors,Strength Training,LongBand,12.00
+p605,Portable Bluetooth Keyboard (Foldable),Electronics,Computer Peripherals,FoldType,55.00
+p606,Women's Pencil Skirt,Apparel,Bottoms,OfficeChic,38.00
+p607,Organic Diced Tomatoes (No Salt),Groceries,Canned Goods,HealthyCan,2.80
+p608,Electric Kettle (Stainless Steel),Home & Kitchen,Small Appliances,SteelBrew,40.00
+p609,Kids' STEM Building Kit,Kids & Baby,Educational Toys,EngineerKit,42.00
+p610,Indoor Plant Pot (Ceramic),Home & Garden,Gardening,GreenPot,15.00
+p611,Dry Bag (20L),Sports & Outdoors,Camping Gear,AquaSeal,28.00
+p612,USB-C to USB-A Adapter (Single),Electronics,Computer Peripherals,SimpleConnect,5.00
+p613,Men's Dress Socks (Cotton 3-pack),Apparel,Accessories,SoftSocks,10.00
+p614,Organic Stevia Sweetener,Groceries,Sweeteners,NaturalZero,7.00
+p615,Silicone Spatula (Heat Resistant),Home & Kitchen,Bakeware,ProSpatula,8.00
+p616,Baby Diaper Bag (Backpack),Kids & Baby,Diapers,CarryAll,65.00
+p617,Smart Home Carbon Monoxide & Smoke Detector,Home & Kitchen,Home Security,AllInOneSafe,99.00
+p618,Pilates Ring (Non-Slip),Sports & Outdoors,Fitness Accessories,GripRing,20.00
+p619,Portable Projector (Mini LED),Electronics,Home Theater,PocketLED,150.00
+p620,Women's Blazer,Apparel,Outerwear,SmartBlazer,70.00
+p621,Organic Canned Black Olives,Groceries,Canned Goods,Mediterranean,3.50
+p622,Slow Cooker (3 Quart),Home & Kitchen,Small Appliances,MiniCrock,45.00
+p623,Children's Encyclopedia (Animal),Books,Kids' Books,AnimalWorld,22.00
+p624,Garden Hand Trowel,Home & Garden,Gardening Tools,DigSmart,8.00
+p625,Running Armband (Universal),Sports & Outdoors,Running Accessories,ArmBandPro,15.00
+p626,Gaming Mouse Pad (Small),Electronics,Gaming Accessories,MiniSurface,10.00
+p627,Men's Athletic Shorts (Basketball),Apparel,Activewear,HoopShorts,32.00
+p628,Organic Apple Butter,Groceries,Spreads,AppleSweet,5.00
+p629,Sandwich Maker (2-slice),Home & Kitchen,Small Appliances,DoubleBite,30.00
+p630,Toddler Training Toilet,Kids & Baby,Feeding,PottyPal,28.00
+p631,Smart Body Fat Scale (Bluetooth),Electronics,Health & Fitness,SyncHealth,75.00
+p632,Massage Gun (Mini),Sports & Outdoors,Recovery,MiniRelief,89.00
+p633,Mini Projector (Portable),Electronics,Home Theater,PocketMovie,100.00
+p634,Women's Rain Poncho,Apparel,Outerwear,RainGuard,30.00
+p635,Decaf Instant Coffee,Groceries,Beverages,QuickCalm,9.00
+p636,Food Chopper (Manual),Home & Kitchen,Small Appliances,ChopChop,20.00
+p637,Kids' Art Kit (Paint),Kids & Baby,Crafts,PaintFun,22.00
+p638,Outdoor Security Camera (Wi-Fi),Home & Kitchen,Home Security,SmartWatch,150.00
+p639,Yoga Towel (Non-Slip),Sports & Outdoors,Yoga Accessories,GripTowel,18.00
+p640,Gaming Keyboard (Wireless),Electronics,Computer Peripherals,WirelessKeys,89.00
+p641,Men's Board Shorts (Quick Dry),Apparel,Swimwear,FastDrySwim,35.00
+p642,Organic White Vinegar,Groceries,Condiments,PureWhite,3.00
+p643,Electric Pressure Cooker (Small),Home & Kitchen,Cookware,MiniCook,80.00
+p644,Baby Bouncer (Vibrating),Kids & Baby,Baby Gear,VibeBouncer,70.00
+p645,Smart Power Strip (Surge Protector),Home & Kitchen,Smart Home,SafePlug,50.00
+p646,Weightlifting Gloves (Leather),Sports & Outdoors,Weightlifting,LeatherGrip,22.00
+p647,Instant Camera Film (Twin Pack),Electronics,Cameras,FilmPack,19.99
+p648,Women's Jean Shorts,Apparel,Bottoms,CasualShorts,32.00
+p649,Organic White Rice (Basmati),Groceries,Grains & Pasta,WhiteGrain,7.00
+p650,Electric Toothbrush (Travel),Health & Personal Care,Oral Care,TravelBrush,40.00
+p651,Kids' Swing Set (Backyard),Kids & Baby,Outdoor Play,SwingTime,180.00
+p652,Smart Garden Watering System,Home & Garden,Smart Home,AutoWater,120.00
+p653,Camping Headlamp,Sports & Outdoors,Camping Gear,BrightBeam,15.00
+p654,Portable Document Scanner,Electronics,Printers,DocScan,100.00
+p655,Men's Casual Button-Down Shirt (Long Sleeve),Apparel,Men's Clothing,ClassicCasual,50.00
+p656,Organic Ketchup,Groceries,Condiments,TomatoTang,4.00
+p657,Electric Skillet (Non-Stick),Home & Kitchen,Small Appliances,EasyFry,40.00
+p658,Toddler Play Tunnel,Kids & Baby,Outdoor Play,CrawlFun,25.00
+p659,Smart Light Bulbs (Dimmable),Home & Kitchen,Smart Home,SoftLight,18.00
+p660,Dumbbell Set (Neoprene),Sports & Outdoors,Strength Training,SoftWeights,85.00
+p661,Gaming Desk,Electronics,Gaming Accessories,GameStation,250.00
+p662,Women's Running Leggings (Capri),Apparel,Activewear,CapriFit,35.00
+p663,Organic Quick Oats,Groceries,Breakfast Cereals,FastOats,5.50
+p664,Water Filter Replacement Cartridge (2-pack),Home & Kitchen,Kitchenware,FilterFresh,25.00
+p665,Baby Food Blender,Kids & Baby,Feeding,BlendBaby,60.00
+p666,Portable Monitor (Gaming),Electronics,Monitors,GameScreen,220.00
+p667,Men's Leather Belt,Apparel,Accessories,ClassicBelt,30.00
+p668,Organic Dried Cherries,Groceries,Dried Fruit,CherrySweet,11.00
+p669,Silicone Food Storage Containers (Set),Home & Kitchen,Food Storage,ContainerSet,25.00
+p670,Kids' Bike (16-inch),Kids & Baby,Outdoor Play,YouthBike,120.00
+p671,Hiking Poles (Carbon Fiber),Sports & Outdoors,Hiking Gear,LightTrek,55.00
+p672,USB-C to HDMI Cable,Electronics,Computer Peripherals,VideoLink,15.00
+p673,Women's Winter Beanie,Apparel,Accessories,CozyBeanie,15.00
+p674,Organic Gluten-Free Bread,Groceries,Baked Goods,GFBread,7.00
+p675,Electric Toothpaste (Whitening),Health & Personal Care,Oral Care,WhiteSmile,12.00
+p676,Kids' Building Blocks (Small Set),Kids & Baby,Toys,MiniBuild,20.00
+p677,Smart Home Security System (DIY Kit),Home & Kitchen,Home Security,DIYSecure,299.00
+p678,Yoga Mat (Thick),Sports & Outdoors,Yoga Accessories,ThickYoga,30.00
+p679,VR Controller Set,Electronics,Gaming Accessories,VRControl,80.00
+p680,Men's Puffer Jacket,Apparel,Outerwear,PuffyWarm,85.00
+p681,Organic Espresso Beans,Groceries,Beverages,EspressoBold,22.00
+p682,Handheld Immersion Blender,Home & Kitchen,Small Appliances,BlendStick,35.00
+p683,Baby Play Mat with Arch,Kids & Baby,Toys,ActivityArch,45.00
+p684,Smart Home Smart Plug (Outdoor),Home & Kitchen,Smart Home,OutdoorPower,25.00
+p685,Resistance Loop Bands (Heavy Duty),Sports & Outdoors,Fitness Accessories,PowerLoops,19.99
+p686,Portable Power Bank (30000mAh),Electronics,Mobile Accessories,MegaCharge,59.99
+p687,Women's Casual Blouse (Floral),Apparel,Tops,FlowerChic,38.00
+p688,Organic Whole Flax Seeds,Groceries,Superfoods,FlaxPower,7.00
+p689,Stainless Steel Cookware Set (5-piece),Home & Kitchen,Cookware,ProCook,150.00
+p690,Kids' Craft Kit (Slime),Kids & Baby,Crafts,SlimeFun,18.00
+p691,Outdoor Solar Garden Lights (Decorative),Home & Garden,Outdoor Lighting,DecoGlow,25.00
+p692,Running Hydration Belt (Large),Sports & Outdoors,Running Accessories,MaxiHydra,40.00
+p693,USB Microphone (Condenser),Electronics,Audio,StudioVoice,85.00
+p694,Women's Dress Boots,Apparel,Footwear,ElegantStride,85.00
+p695,Organic Red Lentils,Groceries,Grains & Pasta,RedPulse,6.50
+p696,Electric Toothbrush Holder,Health & Personal Care,Oral Care,BrushStand,10.00
+p697,Kids' Sandbox (with Cover),Kids & Baby,Outdoor Play,CoveredSand,90.00
+p698,Smart Garden Soil Sensor,Home & Garden,Smart Home,SoilMonitor,40.00
+p699,Camping Tent (2-person),Sports & Outdoors,Camping Gear,DuoTent,99.00
+p700,Portable Photo Printer (Instant),Electronics,Printers,InstantSnap,129.00
+p701,Men's Casual Shirt (Denim),Apparel,Men's Clothing,DenimLook,48.00
+p702,Organic Hot Sauce,Groceries,Condiments,SpicyKick,6.00
+p703,Electric Griddle (Compact),Home & Kitchen,Small Appliances,MiniGrill,45.00
+p704,Toddler Playpen (Portable),Kids & Baby,Baby Gear,TravelPlay,95.00
+p705,Smart Light Bulbs (Smart Home Compatible),Home & Kitchen,Smart Home,SmartBulb,20.00
+p706,Dumbbell Rack (Compact),Sports & Outdoors,Strength Training,MiniGym,40.00
+p707,Gaming Headset (Surround Sound),Electronics,Gaming Accessories,ImmersiveAudio,130.00
+p708,Women's Running Shorts (2-in-1),Apparel,Activewear,DualRun,32.00
+p709,Organic Gluten-Free Granola,Groceries,Breakfast Cereals,GFCrunch,8.50
+p710,Water Filter Pitcher (Glass),Home & Kitchen,Kitchenware,GlassFilter,38.00
+p711,Baby Food Steamer & Blender,Kids & Baby,Feeding,SteamBlend,85.00
+p712,Portable Monitor (USB-C),Electronics,Monitors,USBCScreen,170.00
+p713,Men's Winter Hat,Apparel,Accessories,WarmHat,18.00
+p714,Organic Dried Cranberries (Sweetened),Groceries,Dried Fruit,SweetCran,9.00
+p715,Silicone Food Storage Containers (Round),Home & Kitchen,Food Storage,RoundFresh,20.00
+p716,Kids' Scooter (Foldable),Kids & Baby,Outdoor Play,FoldScoot,50.00
+p717,Hiking Backpack (Large Capacity),Sports & Outdoors,Hiking Gear,ExpeditionPack,110.00
+p718,USB-C to DisplayPort Adapter,Electronics,Computer Peripherals,DPConnect,18.00
+p719,Women's Winter Parka,Apparel,Outerwear,ArcticStyle,150.00
+p720,Organic Chicken Broth,Groceries,Canned Goods,ChickenBase,3.50
+p721,Espresso Machine (Automatic),Home & Kitchen,Small Appliances,AutoBrew,250.00
+p722,Kids' Art Easel (Magnetic),Kids & Baby,Crafts,MagneticArt,60.00
+p723,Smart Home Security Camera (Battery Powered),Home & Kitchen,Home Security,WireFreeCam,180.00
+p724,Foam Roller (Textured),Sports & Outdoors,Recovery,TextureRoll,25.00
+p725,Portable Power Bank (Wireless Charging),Electronics,Mobile Accessories,WirelessPower,45.00
+p726,Women's Yoga Mat,Apparel,Activewear,YogaPro,28.00
+p727,Gluten-Free Cookies,Groceries,Snacks,SweetGF,5.50
+p728,Digital Kitchen Scale (Compact),Home & Kitchen,Kitchenware,MiniScale,18.00
+p729,Baby Bouncer (Music & Vibrations),Kids & Baby,Baby Gear,MusicalBouncer,80.00
+p730,Wireless Charging Stand (Multi-device),Electronics,Mobile Accessories,MultiCharge,35.00
+p731,Men's Casual Boots (Chukka),Apparel,Footwear,ChukkaStyle,80.00
+p732,Organic Canned Tomatoes (Whole Peeled),Groceries,Canned Goods,WholeRed,2.70
+p733,Silicone Baking Mat (Small),Home & Kitchen,Bakeware,MiniBake,9.00
+p734,Kids' Play Tent (Teepee),Kids & Baby,Outdoor Play,TeepeeFun,40.00
+p735,Outdoor Patio Dining Set,Home & Garden,Patio Furniture,DineOutdoors,350.00
+p736,Fitness Tracker (Heart Rate Monitor),Electronics,Wearable Technology,HeartFit,99.00
+p737,Women's Fleece Jacket (Full Zip),Apparel,Outerwear,ZipFleece,55.00
+p738,Canned Black Olives (Sliced),Groceries,Canned Goods,SlicedOlives,3.00
+p739,Air Fryer (Large Capacity),Home & Kitchen,Small Appliances,FamilyFry,110.00
+p740,Toddler Learning Puzzle (Wooden),Kids & Baby,Toys,WoodLearn,18.00
+p741,Smart Home Smart Lock (Fingerprint),Home & Kitchen,Home Security,FingerprintLock,250.00
+p742,Exercise Bands (Resistance Loop Set),Sports & Outdoors,Fitness Accessories,LoopSet,22.00
+p743,Bluetooth Headphones (On-Ear),Electronics,Audio,OnEarSound,60.00
+p744,Men's Dress Pants (Classic Fit),Apparel,Men's Clothing,ClassicPants,65.00
+p745,Organic Agave Nectar (Dark),Groceries,Sweeteners,DarkSweet,10.00
+p746,Ceramic Dinner Plate (Single),Home & Kitchen,Tableware,SinglePlate,12.00
+p747,Baby Playard (Bassinet Combo),Kids & Baby,Baby Gear,SleepNPlay,180.00
+p748,Smart Home Carbon Monoxide Detector (Wi-Fi),Home & Kitchen,Home Security,WiFiCO,85.00
+p749,Adjustable Jump Rope (PVC),Sports & Outdoors,Cardio Equipment,PVCJump,15.00
+p750,Portable Bluetooth Speaker (Rugged),Electronics,Audio,RuggedSound,99.00
+p751,Women's Casual Jacket (Denim),Apparel,Outerwear,DenimJacket,60.00
+p752,Organic Whole Grain Cereal (Kids),Groceries,Breakfast Cereals,KidsCrunch,6.50
+p753,Handheld Garment Steamer,Home & Kitchen,Small Appliances,SteamSmooth,30.00
+p754,Kids' Stuffed Animal (Large),Kids & Baby,Toys,GiantFriend,35.00
+p755,Outdoor Solar String Lights (Warm White),Home & Garden,Outdoor Lighting,WarmGlow,30.00
+p756,Hiking Backpack (Waterproof),Sports & Outdoors,Hiking Gear,WetProofPack,85.00
+p757,USB-C to HDMI Multiport Adapter,Electronics,Computer Peripherals,HDMIHub,45.00
+p758,Men's Casual Shorts (Drawstring),Apparel,Men's Clothing,RelaxedShorts,30.00
+p759,Organic Dried Cranberries (Unsweetened),Groceries,Dried Fruit,TartCran,9.50
+p760,Silicone Pot Holders (Oven Mitt Style),Home & Kitchen,Bakeware,MittSafe,15.00
+p761,Baby Teething Mitt,Kids & Baby,Baby Gear,MittTeethe,15.00
+p762,Smart Home Leak Detector (Water Alarm),Home & Kitchen,Home Security,WaterAlarm,20.00
+p763,Pilates Reformer (Home Use),Sports & Outdoors,Fitness Equipment,HomeReformer,499.00
+p764,Portable Media Player (High Res),Electronics,Home Theater,HiResMedia,150.00
+p765,Women's Knit Cardigan (Short),Apparel,Sweaters & Cardigans,ShortCozy,40.00
+p766,Canned Mixed Vegetables,Groceries,Canned Goods,MixedVeg,2.00
+p767,Electric Pressure Cooker (Smart),Home & Kitchen,Cookware,SmartPot,150.00
+p768,Children's Storybook (Interactive),Books,Kids' Books,InteractiveStory,18.00
+p769,Garden Hand Pruners,Home & Garden,Gardening Tools,SharpCut,12.00
+p770,Running Belt (Slim),Sports & Outdoors,Running Accessories,SlimRun,10.00
+p771,Gaming Mouse (Wireless RGB),Electronics,Gaming Accessories,WirelessChroma,75.00
+p772,Men's Athletic T-Shirt (Cotton),Apparel,Activewear,SoftTee,20.00
+p773,Organic Mayo (Vegan),Groceries,Condiments,VeganMayo,5.50
+p774,Electric Griddle (Removable Plates),Home & Kitchen,Small Appliances,EasyCleanGrill,60.00
+p775,Kids' Art Set (Crayons & Markers),Kids & Baby,Crafts,ColorBlast,25.00
+p776,Outdoor Solar Spotlights (2-pack),Home & Garden,Outdoor Lighting,SpotGlow,30.00
+p777,Fitness Resistance Bands (Mini Loop Set),Sports & Outdoors,Fitness Accessories,MiniLoops,15.00
+p778,USB-C to USB-A Cable (2-pack),Electronics,Computer Peripherals,DualConnect,10.00
+p779,Women's Slip-On Sneakers,Apparel,Footwear,EasySlip,48.00
+p780,Organic Quinoa (White),Groceries,Grains & Pasta,WhiteQuinoa,10.00
+p781,Electric Toothbrush (Rechargeable),Health & Personal Care,Oral Care,ChargeBrush,55.00
+p782,Kids' Play Tent (Indoor),Kids & Baby,Outdoor Play,IndoorFun,35.00
+p783,Smart Home Security Camera (Wired),Home & Kitchen,Home Security,WiredWatch,120.00
+p784,Yoga Mat (Eco-Friendly),Sports & Outdoors,Yoga Accessories,EcoYoga,35.00
+p785,VR Headset (Standalone),Electronics,Gaming Accessories,QuestVR,499.00
+p786,Men's Peacoat,Apparel,Outerwear,ClassicPeacoat,110.00
+p787,Organic Light Roast Coffee (Whole Bean),Groceries,Beverages,LightBrew,17.00
+p788,Stand Mixer (Professional),Home & Kitchen,Small Appliances,ProMixer,250.00
+p789,Baby Activity Jumper,Kids & Baby,Baby Gear,JumpNPlay,90.00
+p790,Smart Home Smart Thermostat (Wi-Fi),Home & Kitchen,Smart Home,WiFiTemp,149.00
+p791,Exercise Bike (Folding),Sports & Outdoors,Cardio Equipment,FoldBike,180.00
+p792,Bluetooth Car Kit (FM Transmitter),Electronics,Audio,FMConnect,20.00
+p793,Men's Denim Jacket (Classic),Apparel,Outerwear,TimelessDenim,70.00
+p794,Organic Maple Syrup (Dark Robust),Groceries,Sweeteners,RichMaple,18.00
+p795,Ceramic Baking Dish (Single),Home & Kitchen,Bakeware,SoloBake,18.00
+p796,Baby Changing Table,Kids & Baby,Baby Gear,ChangeStation,75.00
+p797,Smart Home Lighting (Smart Bulbs 2-pack),Home & Kitchen,Smart Home,DuoBulbs,35.00
+p798,Resistance Band Set (Medium),Sports & Outdoors,Strength Training,MidResistance,20.00
+p799,Portable Power Station (Solar Compatible),Electronics,Power & Batteries,SunPower,299.00
+p800,Women's Winter Parka (Long),Apparel,Outerwear,ExtremeWarmth,160.00
+p801,Organic Quinoa (Red),Groceries,Grains & Pasta,RedQuinoa,11.00
+p802,Digital Food Thermometer (Instant Read),Home & Kitchen,Kitchenware,InstantTemp,25.00
+p803,Baby Play Mat (Foldable),Kids & Baby,Toys,FoldPlay,45.00
+p804,Smart Home Security System (Professional),Home & Kitchen,Home Security,ProSecure,499.00
+p805,Adjustable Kettlebell (5-20lbs),Sports & Outdoors,Strength Training,LightIron,80.00
+p806,Gaming Mouse (Wireless Ergonomic),Electronics,Gaming Accessories,ErgoGameMouse,65.00
+p807,Women's Active Tank Top (Racerback),Apparel,Activewear,RacerFit,22.00
+p808,Organic Dried Cranberries (Juice Sweetened),Groceries,Dried Fruit,JuiceCran,10.00
+p809,Reusable Snack Bags (Set of 3),Home & Kitchen,Food Storage,SnackFresh,12.00
+p810,Kids' Tricycle (Push Handle),Kids & Baby,Outdoor Play,PushTrike,70.00
+p811,Camping Sleeping Bag (3-season),Sports & Outdoors,Camping Gear,SleepWarm,80.00
+p812,USB-C to HDMI Adapter (4K),Electronics,Computer Peripherals,4KConnect,25.00
+p813,Men's Polo Shirt (Performance),Apparel,Men's Clothing,SportPolo,38.00
+p814,Organic Whole Wheat Bread Flour,Groceries,Baking Supplies,BreadHealthy,7.00
+p815,Digital Kitchen Scale (Baking),Home & Kitchen,Kitchenware,BakeScale,28.00
+p816,Baby Playard (Portable),Kids & Baby,Baby Gear,TravelPlayard,110.00
+p817,Smart Home Water Leak Detector (Wi-Fi),Home & Kitchen,Home Security,WiFiLeak,40.00
+p818,Balance Ball (Exercise),Sports & Outdoors,Fitness Equipment,StabilityBall,30.00
+p819,Portable Bluetooth Earbuds (Sport),Electronics,Audio,SportSound,45.00
+p820,Women's Rain Jacket (Packable),Apparel,Outerwear,PackRain,80.00
+p821,Organic Whole Grain Cereal (Adult),Groceries,Breakfast Cereals,AdultCrunch,7.50
+p822,Electric Toothbrush (Smart),Health & Personal Care,Oral Care,SmartBrush,120.00
+p823,Kids' Art Smock (Long Sleeve),Kids & Baby,Crafts,FullCoverArt,15.00
+p824,Smart Home Video Doorbell (Hardwired),Home & Kitchen,Home Security,WiredRing,170.00
+p825,Resistance Bands with Handles (Heavy),Sports & Outdoors,Strength Training,HeavyBands,35.00
+p826,Gaming Headset (Wired),Electronics,Gaming Accessories,WiredAudio,75.00
+p827,Men's Swim Trunks (Board Shorts),Apparel,Swimwear,BoardShorts,30.00
+p828,Organic Dried Pineapple,Groceries,Dried Fruit,SweetPineapple,10.00
+p829,Glass Food Storage Containers (Rectangular),Home & Kitchen,Food Storage,RectFresh,30.00
+p830,Toddler Learning Tower (Adjustable),Kids & Baby,Baby Gear,AdjustTower,110.00
+p831,Smart Home Thermostat (Programmable),Home & Kitchen,Smart Home,ProgramTemp,110.00
+p832,Adjustable Dumbbell (Pair),Sports & Outdoors,Strength Training,DuoFlexiWeight,160.00
+p833,Gaming Keyboard (Tenkeyless),Electronics,Computer Peripherals,TKLKeys,85.00
+p834,Women's Active Leggings (High Compression),Apparel,Activewear,CompFit,48.00
+p835,Organic Cashew Butter,Groceries,Spreads,CashewSmooth,11.00
+p836,Ceramic Knife Set (5-piece),Home & Kitchen,Kitchenware,ProChefKnives,60.00
+p837,Baby Playard (Travel),Kids & Baby,Baby Gear,TravelPlayard,95.00
+p838,Portable Charger (26800mAh),Electronics,Mobile Accessories,MaxiPower,69.99
+p839,Men's Casual Hoodie (Pullover),Apparel,Men's Clothing,PulloverComfort,58.00
+p840,Organic Dried Apricots (Unsweetened),Groceries,Dried Fruit,NaturalApricot,10.50
+p841,Stainless Steel Saucepan Set (3-piece),Home & Kitchen,Cookware,SaucePro,70.00
+p842,Kids' Craft Kit (Jewelry Making),Kids & Baby,Crafts,JewelryFun,25.00
+p843,Outdoor Patio String Lights (LED),Home & Garden,Outdoor Lighting,LEDPatio,38.00
+p844,Running Vest (Hydration),Sports & Outdoors,Running Accessories,HydraVest,50.00
+p845,USB Webcam (4K),Electronics,Computer Peripherals,UltraView,99.00
+p846,Women's Heeled Boots,Apparel,Footwear,ElegantHeel,80.00
+p847,Organic Cane Sugar,Groceries,Sweeteners,PureCane,6.00
+p848,Electric Wine Cooler (Single Bottle),Home & Kitchen,Kitchenware,WineChill,40.00
+p849,Toddler Safety Harness,Kids & Baby,Baby Gear,SafeStroll,18.00
+p850,Smart Home Air Purifier,Home & Kitchen,Smart Home,PureBreathe,150.00
+p851,Pull-Up Bar (Multi-Grip),Sports & Outdoors,Strength Training,MultiGrip,40.00
+p852,Portable Bluetooth Speaker (High Fidelity),Electronics,Audio,HiFiSound,120.00
+p853,Men's Dress Shirt (Slim Fit),Apparel,Men's Clothing,SlimFitShirt,55.00
+p854,Organic Decaf Coffee (Ground),Groceries,Beverages,DecafCalm,12.00
+p855,Slow Juicer (Cold Press),Home & Kitchen,Small Appliances,ColdPressJuice,180.00
+p856,Children's Storybook (Hardcover),Books,Kids' Books,HardcoverStory,15.00
+p857,Garden Shovel,Home & Garden,Gardening Tools,DigDeep,15.00
+p858,Jump Rope (Speed),Sports & Outdoors,Cardio Equipment,SpeedJumpPro,22.00
+p859,Wireless Charging Car Mount (Vent),Electronics,Mobile Accessories,VentCharge,30.00
+p860,Women's Active Hoodie (Full Zip),Apparel,Activewear,ZipActive,60.00
+p861,Organic Gluten-Free Cereal,Groceries,Breakfast Cereals,GFBreakfast,7.00
+p862,Electric Kettle (Gooseneck),Home & Kitchen,Small Appliances,PourOver,60.00
+p863,Baby Playpen (Extra Large),Kids & Baby,Baby Gear,SuperPlay,200.00
+p864,Smart Home Lighting (Smart Bulbs 4-pack),Home & Kitchen,Smart Home,QuadBulbs,60.00
+p865,Yoga Strap (D-Ring),Sports & Outdoors,Yoga Accessories,DRingStrap,12.00
+p866,Portable Monitor (17.3-inch),Electronics,Monitors,LargeScreenGo,220.00
+p867,Men's Casual Shirt (Linen),Apparel,Men's Clothing,LinenBreeze,45.00
+p868,Organic Dried Dates,Groceries,Dried Fruit,SweetDates,13.00
+p869,Reusable Sandwich Bags (Set of 4),Home & Kitchen,Food Storage,SandwichFresh,15.00
+p870,Kids' Bike (20-inch),Kids & Baby,Outdoor Play,TeenBike,150.00
+p871,Camping Backpack (Waterproof),Sports & Outdoors,Camping Gear,WaterproofPack,120.00
+p872,USB-C to Ethernet + HDMI Adapter,Electronics,Computer Peripherals,AllInOneHub,55.00
+p873,Women's Winter Coat (Puffer),Apparel,Outerwear,PuffyCoat,100.00
+p874,Organic Vegetable Broth (Low Sodium),Groceries,Canned Goods,LowSaltVeg,3.20
+p875,Espresso Coffee Grinder (Electric),Home & Kitchen,Small Appliances,ElectricGrind,95.00
+p876,Toddler Art Easel (Adjustable),Kids & Baby,Crafts,AdjustArt,65.00
+p877,Smart Home Water Sensor (Temperature),Home & Kitchen,Smart Home,TempWater,30.00
+p878,Foam Roller (Vibrating),Sports & Outdoors,Recovery,VibeRoll,60.00
+p879,Portable Power Bank (Solar),Electronics,Mobile Accessories,SolarPower,70.00
+p880,Women's Yoga Shorts,Apparel,Activewear,YogaShorts,25.00
+p881,Gluten-Free Flour Blend,Groceries,Baking Supplies,GFBake,8.00
+p882,Digital Food Scale (Kitchen),Home & Kitchen,Kitchenware,KitchenScale,22.00
+p883,Baby Walker (Activity Center),Kids & Baby,Baby Gear,ActivityWalker,70.00
+p884,Wireless Charging Pad (Vertical),Electronics,Mobile Accessories,StandCharge,22.00
+p885,Men's Casual Sneakers (High-Top),Apparel,Footwear,HighTopUrban,75.00
+p886,Organic Canned Tomatoes (Diced),Groceries,Canned Goods,DicedRed,2.60
+p887,Silicone Baking Mat (Set of 2),Home & Kitchen,Bakeware,DuoBake,18.00
+p888,Kids' Play Tent (Pop-Up),Kids & Baby,Outdoor Play,PopUpFun,35.00
+p889,Outdoor Patio Furniture Cover,Home & Garden,Patio Furniture,CoverAll,40.00
+p890,Fitness Tracker (GPS),Electronics,Wearable Technology,GPSTrack,149.00
+p891,Women's Fleece Jacket (Hooded),Apparel,Outerwear,HoodedFleece,60.00
+p892,Canned Baked Beans,Groceries,Canned Goods,BakedBeans,2.20
+p893,Air Fryer (Smart),Home & Kitchen,Small Appliances,SmartFry,130.00
+p894,Toddler Learning Toy (Musical),Kids & Baby,Toys,MusicLearn,25.00
+p895,Smart Home Smart Lock (Bluetooth),Home & Kitchen,Home Security,BluetoothLock,199.00
+p896,Exercise Bands (Tube Set with Handles),Sports & Outdoors,Fitness Accessories,TubeSet,30.00
+p897,Bluetooth Headphones (Noise Cancelling),Electronics,Audio,QuietSound,110.00
+p898,Men's Dress Pants (Flat Front),Apparel,Men's Clothing,FlatFront,62.00
+p899,Organic Maple Syrup (Light Amber),Groceries,Sweeteners,AmberMaple,17.00
+p900,Ceramic Coffee Mug (Single),Home & Kitchen,Tableware,SingleMug,8.00
+p901,Baby Playard (Nursery Center),Kids & Baby,Baby Gear,NurseryPlay,220.00
+p902,Smart Home Carbon Monoxide Detector (Battery),Home & Kitchen,Home Security,BatteryCO,65.00
+p903,Adjustable Jump Rope (Weighted Handles),Sports & Outdoors,Cardio Equipment,WeightedJump,25.00
+p904,Portable Bluetooth Speaker (Compact),Electronics,Audio,MiniBoom,40.00
+p905,Women's Casual Jacket (Rain),Apparel,Outerwear,RainProtect,70.00
+p906,Organic Whole Grain Cereal (High Fiber),Groceries,Breakfast Cereals,FiberCrunch,8.00
+p907,Handheld Steamer (Travel),Home & Kitchen,Small Appliances,TravelSteam,25.00
+p908,Kids' Stuffed Animal (Small),Kids & Baby,Toys,MiniFriend,15.00
+p909,Outdoor Solar Path Lights (Decorative),Home & Garden,Outdoor Lighting,DecoPath,30.00
+p910,Hiking Backpack (Ultralight),Sports & Outdoors,Hiking Gear,LightPack,95.00
+p911,USB-C to USB-A Hub,Electronics,Computer Peripherals,USBCHub,28.00
+p912,Men's Casual Shorts (Cargo),Apparel,Men's Clothing,CargoComfort,38.00
+p913,Organic Dried Mixed Berries,Groceries,Dried Fruit,MixedBerry,12.00
+p914,Silicone Pot Holders (Square),Home & Kitchen,Bakeware,SquareHeat,10.00
+p915,Baby Teething Ring,Kids & Baby,Baby Gear,RingTeethe,10.00
+p916,Smart Home Leak Detector (Siren),Home & Kitchen,Home Security,SirenLeak,35.00
+p917,Pilates Bar Kit,Sports & Outdoors,Fitness Equipment,BarFit,45.00
+p918,Portable Media Player (Video),Electronics,Home Theater,VideoGo,110.00
+p919,Women's Knit Cardigan (Open Front),Apparel,Sweaters & Cardigans,OpenCozy,50.00
+p920,Canned Green Beans (No Salt),Groceries,Canned Goods,LowSaltGreen,1.80
+p921,Electric Pressure Cooker (Large),Home & Kitchen,Cookware,MaxiCook,140.00
+p922,Children's Storybook (Board Book),Books,Kids' Books,BoardStory,10.00
+p923,Garden Hand Cultivator,Home & Garden,Gardening Tools,CultivateEase,9.00
+p924,Running Belt (Waterproof),Sports & Outdoors,Running Accessories,WaterproofRun,18.00
+p925,Gaming Mouse (Ergonomic),Electronics,Gaming Accessories,ErgoMouse,45.00
+p926,Men's Athletic Shorts (Running),Apparel,Activewear,RunShorts,28.00
+p927,Organic Hot Sauce (Mild),Groceries,Condiments,MildKick,5.00
+p928,Electric Griddle (Non-Stick Large),Home & Kitchen,Small Appliances,LargeEasyFry,70.00
+p929,Kids' Art Set (Paints & Brushes),Kids & Baby,Crafts,PaintMaster,30.00
+p930,Outdoor Solar Deck Lights (4-pack),Home & Garden,Outdoor Lighting,DeckGlow,28.00
+p931,Fitness Resistance Bands (Long Set),Sports & Outdoors,Fitness Accessories,LongBands,25.00
+p932,USB-C to VGA Adapter,Electronics,Computer Peripherals,VGAConnect,15.00
+p933,Women's Espadrille Sandals,Apparel,Footwear,SummerEspadrille,42.00
+p934,Organic Black Beans (Canned),Groceries,Canned Goods,CannedBlack,2.50
+p935,Water Flosser (Cordless),Health & Personal Care,Oral Care,CordlessFloss,60.00
+p936,Kids' Play Tent (Castle),Kids & Baby,Outdoor Play,CastleFun,45.00
+p937,Smart Home Security Camera (Outdoor Pan/Tilt),Home & Kitchen,Home Security,Outdoor360,250.00
+p938,Yoga Wheel (Foam),Sports & Outdoors,Yoga Accessories,FoamWheel,25.00
+p939,VR Headset (PC Compatible),Electronics,Gaming Accessories,PCVR,599.00
+p940,Men's Trench Coat,Apparel,Outerwear,ClassicTrench,130.00
+p941,Organic Whole Coffee Beans (Medium Roast),Groceries,Beverages,MediumBrew,18.00
+p942,Stand Mixer (Planetary Action),Home & Kitchen,Small Appliances,PlanetaryMix,180.00
+p943,Baby Activity Cube,Kids & Baby,Toys,CubeActivity,35.00
+p944,Smart Home Smart Lock (Touchscreen),Home & Kitchen,Home Security,TouchLock,280.00
+p945,Weight Bench (Multi-Position),Sports & Outdoors,Strength Training,MultiBench,199.00
+p946,Portable Photo Printer (Thermal),Electronics,Printers,ThermalPrint,99.00
+p947,Women's Athletic Shorts (Spandex),Apparel,Activewear,SpandexShorts,20.00
+p948,Organic Honey (Wildflower),Groceries,Sweeteners,WildHoney,16.00
+p949,Ceramic Bakeware Set (Square),Home & Kitchen,Bakeware,SquareBake,45.00
+p950,Toddler Learning Toy (Stacking Rings),Kids & Baby,Toys,RingStack,12.00
+p951,Smart Home Smart Plug (Mini),Home & Kitchen,Smart Home,MiniPlug,12.00
+p952,Dumbbell Set (Adjustable 25lbs),Sports & Outdoors,Strength Training,Adjustable25,100.00
+p953,Gaming Chair (Racing Style),Electronics,Gaming Accessories,RaceChair,250.00
+p954,Men's Casual Shirt (Plaid),Apparel,Men's Clothing,PlaidComfort,42.00
+p955,Organic Chia Seeds (White),Groceries,Superfoods,WhiteChia,9.50
+p956,Water Filter Pitcher (Alkaline),Home & Kitchen,Kitchenware,AlkalineWater,40.00
+p957,Baby Food Processor (Compact),Kids & Baby,Feeding,MiniNutriBaby,55.00
+p958,Portable Monitor (Gaming 144Hz),Electronics,Monitors,GameScreen144,280.00
+p959,Women's Winter Gloves (Touchscreen),Apparel,Accessories,TouchGloves,28.00
+p960,Organic Dried Figs (Black Mission),Groceries,Dried Fruit,MissionFigs,14.00
+p961,Reusable Produce Bags (Mesh Set of 6),Home & Kitchen,Food Storage,MeshBags,12.00
+p962,Kids' Balance Bike (Lightweight),Kids & Baby,Outdoor Play,LightBalance,80.00
+p963,Hiking Boots (Women's),Sports & Outdoors,Footwear,TrailMistress,105.00
+p964,USB-C to Ethernet Adapter (Gigabit),Electronics,Computer Peripherals,GigabitConnect,30.00
+p965,Women's Winter Coat (Wool Blend),Apparel,Outerwear,WoolWarm,140.00
+p966,Organic Tomato Paste (Tube),Groceries,Canned Goods,TubeTomato,3.50
+p967,Espresso Machine (Manual Lever),Home & Kitchen,Small Appliances,LeverBrew,350.00
+p968,Toddler Art Easel (Chalkboard/Whiteboard),Kids & Baby,Crafts,DualBoard,70.00
+p969,Smart Home Water Sensor (Freeze Alert),Home & Kitchen,Smart Home,FreezeAlert,35.00
+p970,Foam Roller (Grid Pattern),Sports & Outdoors,Recovery,GridRoll,30.00
+p971,Portable Power Bank (Slim),Electronics,Mobile Accessories,SlimPower,20.00
+p972,Women's Yoga Pants (High Waisted),Apparel,Activewear,HighYoga,35.00
+p973,Gluten-Free Bread Crumbs,Groceries,Baking Supplies,GFCrumbs,5.00
+p974,Digital Food Thermometer (Probe),Home & Kitchen,Kitchenware,ProbeTemp,30.00
+p975,Baby Sleep Sack (Organic Cotton),Kids & Baby,Baby Apparel,OrganicSleep,35.00
+p976,Wireless Mouse (Gaming),Electronics,Computer Peripherals,GameClick,40.00
+p977,Men's Dress Shoes (Oxford),Apparel,Footwear,OxfordClassic,80.00
+p978,Organic Lentil Soup (Low Sodium),Groceries,Canned Goods,LowSaltLentil,3.00
+p979,Silicone Baking Mat (Round),Home & Kitchen,Bakeware,RoundBake,12.00
+p980,Kids' Board Games (Educational),Kids & Baby,Toys,LearnPlay,30.00
+p981,Outdoor String Lights (Battery Operated),Home & Garden,Outdoor Lighting,BatteryGlow,25.00
+p982,Fitness Smartwatch (GPS & HR),Electronics,Wearable Technology,GPSHeartFit,180.00
+p983,Women's Puffer Vest (Hooded),Apparel,Outerwear,HoodedPuffy,60.00
+p984,Canned Mixed Beans,Groceries,Canned Goods,MixedBeans,2.00
+p985,Single Serve Coffee Maker (K-Cup Compatible),Home & Kitchen,Small Appliances,KCupBrew,80.00
+p986,Toddler Push Toy (Wooden),Kids & Baby,Toys,WoodPush,35.00
+p987,Smart Home Motion Sensor (Pet Immune),Home & Kitchen,Smart Home,PetSafeMotion,25.00
+p988,Yoga Mat (Travel),Sports & Outdoors,Yoga Accessories,TravelYoga,25.00
+p989,Bluetooth Speaker (Portable Rugged),Electronics,Audio,RuggedMini,55.00
+p990,Men's Hiking Boots,Apparel,Footwear,MountainStride,120.00
+p991,Organic Balsamic Vinegar (Aged),Groceries,Condiments,AgedBalsamic,25.00
+p992,Stainless Steel Mixing Bowl Set (Lids),Home & Kitchen,Kitchenware,LidMixPro,35.00
+p993,Baby Carrier (Soft Structured),Kids & Baby,Baby Gear,SoftCarry,70.00
+p994,Smart Home Door/Window Sensor (2-pack),Home & Kitchen,Home Security,DuoEntryGuard,38.00
+p995,Medicine Ball (15lb),Sports & Outdoors,Strength Training,HeavyBall,45.00
+p996,Portable USB Fan (Clip-on),Electronics,Personal Care,ClipBreeze,15.00
+p997,Women's Knit Dress (Maxi),Apparel,Women's Clothing,MaxiKnit,60.00
+p998,Organic Chickpea Flour,Groceries,Baking Supplies,ChickpeaBake,8.00
+p999,Electric Crepe Maker (Non-Stick),Home & Kitchen,Small Appliances,EasyCrepe,40.00
+p1000,Kids' Science Kit (Robotics),Kids & Baby,Educational Toys,RobotLab,60.00
+p1001,Garden Hose (Expandable),Home & Garden,Gardening Tools,FlexiHose,40.00
+p1002,Running Hydration Vest (Large Capacity),Sports & Outdoors,Running Accessories,MaxiHydraVest,70.00
+p1003,USB-C to USB-C Cable (Long),Electronics,Mobile Accessories,LongPower,15.00
+p1004,Men's Boxer Briefs (Performance),Apparel,Underwear,SportBriefs,25.00
+p1005,Organic Coconut Flour (1kg),Groceries,Baking Supplies,CoconutBake,10.00
+p1006,Silicone Baking Cups (Jumbo),Home & Kitchen,Bakeware,JumboCupcake,10.00
+p1007,Baby Diaper Pail (Hands-Free),Kids & Baby,Diapers,FootPedalPail,50.00
+p1008,Smart Home Smoke Detector (Connected),Home & Kitchen,Home Security,ConnectedSafe,80.00
+p1009,Balance Board (Wooden),Sports & Outdoors,Fitness Equipment,WoodBalance,35.00
+p1010,Portable Bluetooth Earbuds (Noise Cancelling),Electronics,Audio,QuietPods,60.00
+p1011,Women's Rain Boots (Mid-Calf),Apparel,Footwear,MidRain,50.00
+p1012,Organic Whole Wheat Pasta (Spaghetti),Groceries,Grains & Pasta,SpaghettiWheat,4.00
+p1013,Electric Toothbrush (Kids' Rechargeable),Health & Personal Care,Oral Care,KidsChargeBrush,35.00
+p1014,Kids' Art Smock (Waterproof),Kids & Baby,Crafts,WaterproofArt,18.00
+p1015,Smart Home Video Doorbell (Pro),Home & Kitchen,Home Security,ProRing,249.00
+p1016,Resistance Bands with Door Anchor (Heavy Duty),Sports & Outdoors,Strength Training,ProDoorGym,40.00
+p1017,Gaming Headset Stand (RGB),Electronics,Gaming Accessories,ChromaStand,28.00
+p1018,Men's Swim Trunks (Quick Dry),Apparel,Swimwear,FastDryTrunks,28.00
+p1019,Organic Dried Mango (Unsweetened),Groceries,Dried Fruit,NaturalMango,12.00
+p1020,Glass Food Storage Containers (Round Lids),Home & Kitchen,Food Storage,RoundLidFresh,25.00
+p1021,Toddler Learning Tower (Foldable),Kids & Baby,Baby Gear,FoldTower,110.00
+p1022,Smart Home Thermostat (Smart Learning),Home & Kitchen,Smart Home,LearningTemp,299.00
+p1023,Adjustable Dumbbell (Single 50lbs),Sports & Outdoors,Strength Training,Single50,120.00
+p1024,Gaming Keyboard (Low Profile),Electronics,Computer Peripherals,LowProfileKeys,110.00
+p1025,Women's Active Leggings (Capri),Apparel,Activewear,CapriActive,38.00
+p1026,Organic Peanut Butter (Smooth),Groceries,Spreads,SmoothNutty,8.50
+p1027,Ceramic Knife Set (6-piece),Home & Kitchen,Kitchenware,ChefSix,70.00
+p1028,Baby Playard (with Canopy),Kids & Baby,Baby Gear,CanopyPlay,130.00
+p1029,Portable Charger (10000mAh Slim),Electronics,Mobile Accessories,SlimPowerBank,28.00
+p1030,Men's Casual Hoodie (Lightweight),Apparel,Men's Clothing,LightHoodie,50.00
+p1031,Organic Coconut Flakes,Groceries,Snacks,CoconutCrisp,7.00
+p1032,Stainless Steel Frying Pan (Large),Home & Kitchen,Cookware,LargeProFry,55.00
+p1033,Kids' Art Desk (Adjustable),Kids & Baby,Crafts,AdjustArtDesk,65.00
+p1034,Outdoor Patio Heater (Propane),Home & Garden,Patio Furniture,PropaneWarm,180.00
+p1035,Running Vest (Reflective),Sports & Outdoors,Running Accessories,ReflectVest,40.00
+p1036,USB Webcam (1080p Auto-Focus),Electronics,Computer Peripherals,FocusView,60.00
+p1037,Women's Loafers (Leather),Apparel,Footwear,LeatherLoafers,70.00
+p1038,Organic Brown Sugar (Light),Groceries,Sweeteners,LightBrown,4.50
+p1039,Electric Wine Opener (Rechargeable),Home & Kitchen,Kitchenware,ChargeWine,30.00
+p1040,Toddler Safety Gate (Extra Wide),Kids & Baby,Baby Gear,WideGate,45.00
+p1041,Smart Home Air Quality Monitor (Pro),Home & Kitchen,Smart Home,ProAir,99.00
+p1042,Pull-Up Bar (Wall Mounted),Sports & Outdoors,Strength Training,WallGym,50.00
+p1043,Portable Bluetooth Speaker (Waterproof Large),Electronics,Audio,AquaBoomMax,110.00
+p1044,Men's Dress Shirt (Wrinkle-Free),Apparel,Men's Clothing,NoIronShirt,60.00
+p1045,Organic Coffee Pods (Dark Roast),Groceries,Beverages,BoldPods,20.00
+p1046,Slow Juicer (Masticating),Home & Kitchen,Small Appliances,MasticateJuice,220.00
+p1047,Children's Picture Books (Individual),Books,Kids' Books,SingleStory,10.00
+p1048,Garden Trowel Set,Home & Garden,Gardening Tools,TrowelSet,15.00
+p1049,Jump Rope (Digital Counter),Sports & Outdoors,Cardio Equipment,CountJump,25.00
+p1050,Wireless Charging Car Mount (Dash),Electronics,Mobile Accessories,DashCharge,40.00
+p1051,Women's Active Hoodie (Crop),Apparel,Activewear,CropActive,50.00
+p1052,Organic Gluten-Free Oats (Rolled),Groceries,Breakfast Cereals,RolledGF,7.50
+p1053,Electric Kettle (Temperature Control Glass),Home & Kitchen,Small Appliances,GlassTempBrew,65.00
+p1054,Baby Playpen (with Changing Station),Kids & Baby,Baby Gear,ChangePlay,180.00
+p1055,Smart Home Lighting Starter Kit (Color),Home & Kitchen,Smart Home,ColorHueStart,149.00
+p1056,Yoga Strap (Elastic),Sports & Outdoors,Yoga Accessories,ElasticStrap,15.00
+p1057,Portable Monitor (13.3-inch),Electronics,Monitors,MiniScreenGo,150.00
+p1058,Men's Casual Shirt (Chambray),Apparel,Men's Clothing,ChambrayStyle,40.00
+p1059,Organic Dried Figs (Calimyrna),Groceries,Dried Fruit,CalimyrnaFigs,13.00
+p1060,Reusable Produce Bags (Cotton Mesh),Home & Kitchen,Food Storage,CottonMesh,15.00
+p1061,Kids' Tricycle (Convertible),Kids & Baby,Outdoor Play,ConvertTrike,80.00
+p1062,Camping Cookware Set (Non-Stick),Sports & Outdoors,Camping Gear,NonStickCamp,85.00
+p1063,USB-C to Lightning Cable (Long),Electronics,Mobile Accessories,LongLightning,20.00
+p1064,Women's Winter Coat (Down Fill),Apparel,Outerwear,DownWarm,180.00
+p1065,Organic Vegetable Broth (Organic),Groceries,Canned Goods,OrganicVeg,3.50
+p1066,Espresso Machine (Semi-Automatic),Home & Kitchen,Small Appliances,SemiAutoBrew,300.00
+p1067,Toddler Art Easel (Double-Sided Magnetic),Kids & Baby,Crafts,DualMagArt,75.00
+p1068,Smart Home Water Sensor (Wireless),Home & Kitchen,Smart Home,WirelessLeak,30.00
+p1069,Foam Roller (Extra Firm),Sports & Outdoors,Recovery,FirmRoll,35.00
+p1070,Portable Power Bank (Fast Charging),Electronics,Mobile Accessories,FastChargeBank,35.00
+p1071,Women's Yoga Mat (Non-Slip),Apparel,Activewear,GripYoga,32.00
+p1072,Gluten-Free Pasta (Corn),Groceries,Grains & Pasta,CornPasta,4.80
+p1073,Digital Kitchen Scale (Gram Precision),Home & Kitchen,Kitchenware,GramScale,28.00
+p1074,Baby Bouncer (Portable),Kids & Baby,Baby Gear,TravelBouncer,65.00
+p1075,Wireless Charging Stand (Fast Charge),Electronics,Mobile Accessories,SpeedStand,28.00
+p1076,Men's Casual Boots (Chelsea),Apparel,Footwear,ChelseaStyle,90.00
+p1077,Organic Canned Tomatoes (Fire Roasted),Groceries,Canned Goods,FireRoasted,3.00
+p1078,Silicone Baking Mat (Set of 3),Home & Kitchen,Bakeware,TripleBake,25.00
+p1079,Kids' Play Tent (Outdoor),Kids & Baby,Outdoor Play,OutdoorFun,50.00
+p1080,Outdoor Patio Sectional Set,Home & Garden,Patio Furniture,SectionalComfort,500.00
+p1081,Fitness Tracker (Waterproof),Electronics,Wearable Technology,SwimFit,110.00
+p1082,Women's Fleece Jacket (Quarter Zip),Apparel,Outerwear,QuarterFleece,48.00
+p1083,Canned Green Peas,Groceries,Canned Goods,SweetPeas,1.70
+p1084,Air Fryer (Digital),Home & Kitchen,Small Appliances,DigitalFry,95.00
+p1085,Toddler Learning Toy (Shape Sorter),Kids & Baby,Toys,ShapeMaster,20.00
+p1086,Smart Home Smart Lock (Keypad & Fingerprint),Home & Kitchen,Home Security,BiometricLock,320.00
+p1087,Exercise Bands (Resistance Tube Set),Sports & Outdoors,Fitness Accessories,TubeResistance,28.00
+p1088,Bluetooth Headphones (Sports),Electronics,Audio,SportBeats,70.00
+p1089,Men's Dress Pants (Wrinkle-Free),Apparel,Men's Clothing,NoIronPants,68.00
+p1090,Organic Honey (Clover),Groceries,Sweeteners,CloverHoney,15.00
+p1091,Ceramic Coffee Mug (Large),Home & Kitchen,Tableware,BigMug,10.00
+p1092,Baby Playard (with Bassinet),Kids & Baby,Baby Gear,BassinetPlay,160.00
+p1093,Smart Home Carbon Monoxide Detector (Connected Battery),Home & Kitchen,Home Security,ConnectedCO,80.00
+p1094,Adjustable Jump Rope (Leather),Sports & Outdoors,Cardio Equipment,LeatherJump,22.00
+p1095,Portable Bluetooth Speaker (Waterproof Compact),Electronics,Audio,MiniAquaBoom,65.00
+p1096,Women's Casual Jacket (Bomber),Apparel,Outerwear,BomberChic,75.00
+p1097,Organic Whole Grain Cereal (No Sugar Added),Groceries,Breakfast Cereals,NoSugarCrunch,7.00
+p1098,Handheld Steamer (Powerful),Home & Kitchen,Small Appliances,PowerSteam,40.00
+p1099,Kids' Stuffed Animal (Customizable),Kids & Baby,Toys,MyFriend,45.00
+p1100,Outdoor Solar String Lights (Multi-Color),Home & Garden,Outdoor Lighting,ColorGlow,40.00
+p1101,Hiking Backpack (Internal Frame),Sports & Outdoors,Hiking Gear,InternalFrame,130.00
+p1102,USB-C to Dual HDMI Adapter,Electronics,Computer Peripherals,DualHDMI,50.00
+p1103,Men's Casual Shorts (Denim),Apparel,Men's Clothing,DenimShorts,35.00
+p1104,Organic Dried Mixed Fruit,Groceries,Dried Fruit,FruitMedley,15.00
+p1105,Silicone Oven Mitts (Long),Home & Kitchen,Bakeware,LongHeatGuard,18.00
+p1106,Baby Teething Bibs (3-pack),Kids & Baby,Baby Gear,TeetheBibs,18.00
+p1107,Smart Home Leak Detector (App Enabled),Home & Kitchen,Home Security,AppLeak,50.00
+p1108,Pilates Ring (Soft),Sports & Outdoors,Fitness Accessories,SoftRing,15.00
+p1109,Portable Media Player (MP3),Electronics,Home Theater,MP3Player,60.00
+p1110,Women's Knit Cardigan (Chunky),Apparel,Sweaters & Cardigans,ChunkyCozy,70.00
+p1111,Canned Diced Carrots,Groceries,Canned Goods,DicedCarrots,1.80
+p1112,Electric Pressure Cooker (Wifi Enabled),Home & Kitchen,Cookware,WiFiCooker,180.00
+p1113,Children's Storybook (Personalized),Books,Kids' Books,MyStory,35.00
+p1114,Garden Hand Cultivator (Ergonomic),Home & Garden,Gardening Tools,ErgoCultivate,12.00
+p1115,Running Belt (Phone Holder),Sports & Outdoors,Running Accessories,PhoneRun,20.00
+p1116,Gaming Mouse (RGB Wireless),Electronics,Gaming Accessories,ChromaWireless,85.00
+p1117,Men's Athletic T-Shirt (Compression),Apparel,Activewear,CompTee,30.00
+p1118,Organic BBQ Sauce,Groceries,Condiments,GrillMasterSauce,6.50
+p1119,Electric Griddle (Ceramic),Home & Kitchen,Small Appliances,CeramicGrill,58.00
+p1120,Kids' Art Set (Drawing & Sketching),Kids & Baby,Crafts,SketchMaster,28.00
+p1121,Outdoor Solar Spotlights (Warm White),Home & Garden,Outdoor Lighting,WarmSpots,35.00
+p1122,Fitness Resistance Bands (Heavy Set),Sports & Outdoors,Fitness Accessories,HeavyResistance,35.00
+p1123,USB-C to VGA + HDMI Adapter,Electronics,Computer Peripherals,DisplayCombo,28.00
+p1124,Women's Ankle Boots (Leather),Apparel,Footwear,LeatherAnkle,80.00
+p1125,Organic White Quinoa,Groceries,Grains & Pasta,WhiteGrainQuinoa,10.50
+p1126,Water Flosser (Countertop),Health & Personal Care,Oral Care,CounterFloss,70.00
+p1127,Kids' Play Tent (Spaceship),Kids & Baby,Outdoor Play,SpaceFun,50.00
+p1128,Smart Home Security Camera (Indoor Fixed),Home & Kitchen,Home Security,FixedIndoor,55.00
+p1129,Yoga Mat (Jute),Sports & Outdoors,Yoga Accessories,JuteYoga,40.00
+p1130,VR Headset (Mobile Compatible),Electronics,Gaming Accessories,MobileVR,80.00
+p1131,Men's Parka (Waterproof),Apparel,Outerwear,WaterproofParka,160.00
+p1132,Organic Fair Trade Coffee (Whole Bean),Groceries,Beverages,EthicalWhole,20.00
+p1133,Stand Mixer (Large Capacity),Home & Kitchen,Small Appliances,MaxiMixer,200.00
+p1134,Baby Activity Center (Jumper),Kids & Baby,Baby Gear,JumperCenter,100.00
+p1135,Smart Home Smart Thermostat (Voice Control),Home & Kitchen,Smart Home,VoiceTemp,199.00
+p1136,Exercise Bike (Recumbent),Sports & Outdoors,Cardio Equipment,RecumbentBike,300.00
+p1137,Bluetooth Car Kit (Aux Input),Electronics,Audio,AuxConnect,15.00
+p1138,Men's Denim Jacket (Distressed),Apparel,Outerwear,DistressedDenim,75.00
+p1139,Organic Maple Syrup (Amber Rich),Groceries,Sweeteners,AmberRichMaple,17.50
+p1140,Ceramic Bakeware Set (Round),Home & Kitchen,Bakeware,RoundBakeSet,50.00
+p1141,Baby Changing Pad (Portable),Kids & Baby,Baby Gear,TravelChange,35.00
+p1142,Smart Home Lighting (Smart Bulbs 6-pack),Home & Kitchen,Smart Home,SixBulbs,80.00
+p1143,Resistance Band Set (Extra Heavy),Sports & Outdoors,Strength Training,XHeavyBand,30.00
+p1144,Portable Power Station (Large),Electronics,Power & Batteries,MegaPowerHouse,399.00
+p1145,Women's Winter Parka (Short),Apparel,Outerwear,ShortParka,130.00
+p1146,Organic Quinoa (Black),Groceries,Grains & Pasta,BlackQuinoa,12.00
+p1147,Digital Food Thermometer (Wireless),Home & Kitchen,Kitchenware,WirelessTemp,40.00
+p1148,Baby Play Mat (Activity),Kids & Baby,Toys,ActivityPlayMat,50.00
+p1149,Smart Home Security System (Wireless DIY),Home & Kitchen,Home Security,WirelessDIY,399.00
+p1150,Adjustable Kettlebell (20-60lbs),Sports & Outdoors,Strength Training,HeavyIronCore,180.00
+p1151,"Gaming Mouse (Wired, RGB)",Electronics,Gaming Accessories,WiredChromaMouse,50.00
+p1152,"Women's Active Tank Top (Mesh)",Apparel,Activewear,MeshTank,25.00
+p1153,Organic Dried Cranberries (No Sugar),Groceries,Dried Fruit,NoSugarCran,11.00
+p1154,"Reusable Snack Bags (Large)",Home & Kitchen,Food Storage,LargeSnack,15.00
+p1155,"Kids' Tricycle (Push & Pedal)",Kids & Baby,Outdoor Play,PushPedalTrike,90.00
+p1156,"Camping Sleeping Bag (4-season)",Sports & Outdoors,Camping Gear,ExtremeSleep,100.00
+p1157,"USB-C to HDMI Adapter (Multiport)",Electronics,Computer Peripherals,MultiportHDMI,35.00
+p1158,"Men's Polo Shirt (Moisture-Wicking)",Apparel,Men's Clothing,DryPolo,42.00
+p1159,Organic Whole Wheat Pastry Flour,Groceries,Baking Supplies,PastryHealthy,8.00
+p1160,"Digital Kitchen Scale (Touchscreen)",Home & Kitchen,Kitchenware,TouchScale,35.00
+p1161,"Baby Playard (Large, Portable)",Kids & Baby,Baby Gear,MaxiTravelPlayard,140.00
+p1162,"Smart Home Water Leak Detector (Siren & App)",Home & Kitchen,Home Security,SirenAppLeak,60.00
+p1163,"Balance Board (Rocker)",Sports & Outdoors,Fitness Equipment,RockerBoard,30.00
+p1164,"Portable Bluetooth Earbuds (Waterproof)",Electronics,Audio,AquaPods,55.00
+p1165,"Women's Rain Jacket (Hooded)",Apparel,Outerwear,HoodedRain,85.00
+p1166,"Organic Whole Grain Cereal (Gluten-Free)",Groceries,Breakfast Cereals,GFWholeGrain,8.00
+p1167,"Electric Toothbrush (Sonic, Rechargeable)",Health & Personal Care,Oral Care,SonicCharge,99.00
+p1168,"Kids' Art Smock (Adjustable)",Kids & Baby,Crafts,AdjustArtSmock,20.00
+p1169,"Smart Home Video Doorbell (Battery)",Home & Kitchen,Home Security,BatteryRing,160.00
+p1170,"Resistance Bands with Handles (Light)",Sports & Outdoors,Strength Training,LightBands,25.00
+p1171,"Gaming Headset (Wireless, Surround Sound)",Electronics,Gaming Accessories,WirelessSurround,150.00
+p1172,"Men's Swim Trunks (Patterned, Quick Dry)",Apparel,Swimwear,PatternDrySwim,35.00
+p1173,"Organic Dried Blueberries (Wild)",Groceries,Dried Fruit,WildBlueberry,12.00
+p1174,"Glass Food Storage Containers (Square, Lids)",Home & Kitchen,Food Storage,SquareLidFresh,32.00
+p1175,"Toddler Learning Tower (Kitchen Helper)",Kids & Baby,Baby Gear,KitchenTower,120.00
+p1176,"Smart Home Thermostat (Smart Learning, Voice)",Home & Kitchen,Smart Home,VoiceLearningTemp,350.00
+p1177,"Adjustable Dumbbell (Pair, 50lbs)",Sports & Outdoors,Strength Training,DuoAdjustable50,220.00
+p1178,"Gaming Keyboard (Full Size, RGB)",Electronics,Computer Peripherals,FullChromaKeys,130.00
+p1179,"Women's Active Leggings (Capri, Pocket)",Apparel,Activewear,CapriPocketFit,45.00
+p1180,"Organic Almond Butter (Crunchy)",Groceries,Spreads,CrunchyAlmond,10.00
+p1181,"Ceramic Knife Set (8-piece)",Home & Kitchen,Kitchenware,ChefEight,90.00
+p1182,"Baby Playard (with Bassinet & Changing Station)",Kids & Baby,Baby Gear,AllInOnePlay,250.00
+p1183,"Portable Charger (30000mAh, Fast Charge)",Electronics,Mobile Accessories,MegaFastCharge,79.99
+p1184,"Men's Casual Hoodie (Heavyweight)",Apparel,Men's Clothing,HeavyHoodie,70.00
+p1185,"Organic Coconut Oil (Virgin)",Groceries,Oils & Vinegars,VirginCoconut,15.00
+p1186,"Stainless Steel Saucepan Set (5-piece)",Home & Kitchen,Cookware,ProSauceSet,110.00
+p1187,"Kids' Craft Kit (Painting Set)",Kids & Baby,Crafts,PaintSet,35.00
+p1188,"Outdoor Patio Heater (Electric)",Home & Garden,Patio Furniture,ElectricWarm,120.00
+p1189,"Running Vest (Reflective, Hydration)",Sports & Outdoors,Running Accessories,ReflectHydra,55.00
+p1190,"USB Webcam (1440p)",Electronics,Computer Peripherals,QuadView,75.00
+p1191,"Women's Heeled Boots (Ankle)",Apparel,Footwear,AnkleHeel,75.00
+p1192,"Organic Cane Sugar (Raw)",Groceries,Sweeteners,RawCane,7.00
+p1193,"Electric Wine Cooler (Dual Zone)",Home & Kitchen,Kitchenware,DualWineChill,80.00
+p1194,"Toddler Safety Harness (Backpack Style)",Kids & Baby,Baby Gear,BackpackSafe,22.00
+p1195,"Smart Home Air Purifier (HEPA)",Home & Kitchen,Smart Home,HEPAPure,200.00
+p1196,"Pull-Up Bar (Doorway, Multi-Grip)",Sports & Outdoors,Strength Training,MultiDoorGym,45.00
+p1197,"Portable Bluetooth Speaker (High Fidelity, Compact)",Electronics,Audio,MiniHiFi,80.00
+p1198,"Men's Dress Shirt (Slim Fit, Non-Iron)",Apparel,Men's Clothing,SlimNoIron,65.00
+p1199,"Organic Decaf Coffee (Whole Bean)",Groceries,Beverages,DecafWhole,14.00
+p1200,"Slow Juicer (Vertical)",Home & Kitchen,Small Appliances,VerticalJuice,160.00
+p1201,"Children's Storybook (Personalized, Hardcover)",Books,Kids' Books,MyHardcoverStory,40.00
+p1202,"Garden Shovel (Ergonomic Handle)",Home & Garden,Gardening Tools,ErgoShovel,18.00
+p1203,"Jump Rope (Speed, Weighted)",Sports & Outdoors,Cardio Equipment,WeightedSpeed,28.00
+p1204,"Wireless Charging Car Mount (Air Vent)",Electronics,Mobile Accessories,AirVentCharge,38.00
+p1205,"Women's Active Hoodie (Crop, Zip-Up)",Apparel,Activewear,CropZipActive,55.00
+p1206,"Organic Gluten-Free Cereal (Kids)",Groceries,Breakfast Cereals,KidsGFCrunch,7.50
+p1207,"Electric Kettle (Gooseneck, Temp Control)",Home & Kitchen,Small Appliances,TempPourOver,70.00
+p1208,"Baby Playpen (Extra Large, Portable)",Kids & Baby,Baby Gear,MaxiTravelPlay,220.00
+p1209,"Smart Home Lighting (Smart Bulbs 8-pack)",Home & Kitchen,Smart Home,EightBulbs,99.00
+p1210,"Yoga Strap (Cotton, D-Ring)",Sports & Outdoors,Yoga Accessories,CottonDRing,15.00
+p1211,"Portable Monitor (15.6-inch, Touchscreen)",Electronics,Monitors,TouchTravelScreen,220.00
+p1212,"Men's Casual Shirt (Oxford)",Apparel,Men's Clothing,OxfordCasual,48.00
+p1213,"Organic Dried Dates (Medjool)",Groceries,Dried Fruit,MedjoolDates,15.00
+p1214,"Reusable Sandwich Bags (Large, Set of 2)",Home & Kitchen,Food Storage,LargeSandwich,18.00
+p1215,"Kids' Bike (24-inch)",Kids & Baby,Outdoor Play,YouthBike24,180.00
+p1216,"Camping Backpack (Large, Internal Frame)",Sports & Outdoors,Camping Gear,LargeInternalFrame,150.00
+p1217,"USB-C to Dual DisplayPort Adapter",Electronics,Computer Peripherals,DualDP,60.00
+p1218,"Women's Winter Coat (Long, Down Fill)",Apparel,Outerwear,LongDownWarm,220.00
+p1219,"Organic Vegetable Broth (Low Sodium, Organic)",Groceries,Canned Goods,OrganicLowSaltVeg,3.80
+p1220,"Espresso Machine (Pod Compatible)",Home & Kitchen,Small Appliances,PodBrew,180.00
+p1221,"Toddler Art Easel (Multi-Functional)",Kids & Baby,Crafts,MultiArt,85.00
+p1222,"Smart Home Water Sensor (Temperature & Humidity)",Home & Kitchen,Smart Home,TempHumidWater,45.00
+p1223,"Foam Roller (Vibrating, Compact)",Sports & Outdoors,Recovery,MiniVibeRoll,70.00
+p1224,"Portable Power Bank (Solar, Large)",Electronics,Mobile Accessories,LargeSolarPower,90.00
+p1225,"Women's Yoga Shorts (High Waisted)",Apparel,Activewear,HighYogaShorts,28.00
+p1226,"Gluten-Free Flour Blend (All-Purpose)",Groceries,Baking Supplies,AllPurposeGF,9.00
+p1227,"Digital Food Scale (Precision, Rechargeable)",Home & Kitchen,Kitchenware,ChargeScale,35.00
+p1228,"Baby Walker (Activity Center, Foldable)",Kids & Baby,Baby Gear,FoldActivityWalker,80.00
+p1229,"Wireless Charging Pad (Vertical, Fast Charge)",Electronics,Mobile Accessories,FastStandCharge,35.00
+p1230,"Men's Casual Sneakers (Canvas)",Apparel,Footwear,CanvasUrban,60.00
+p1231,"Organic Canned Tomatoes (Crushed, No Salt)",Groceries,Canned Goods,CrushedNoSalt,2.80
+p1232,"Silicone Baking Mat (Set of 3, Different Sizes)",Home & Kitchen,Bakeware,SizeBake,22.00
+p1233,"Kids' Play Tent (Tunnel & Ball Pit)",Kids & Baby,Outdoor Play,BallPitFun,65.00
+p1234,"Outdoor Patio Furniture Cover (Waterproof)",Home & Garden,Patio Furniture,WaterproofCover,50.00
+p1235,"Fitness Tracker (HR & Sleep)",Electronics,Wearable Technology,SleepHeartFit,120.00
+p1236,"Women's Fleece Jacket (Full Zip, Hooded)",Apparel,Outerwear,HoodedZipFleece,65.00
+p1237,"Canned Baked Beans (Vegetarian)",Groceries,Canned Goods,VeggieBeans,2.50
+p1238,"Air Fryer (Smart, Large Capacity)",Home & Kitchen,Small Appliances,SmartMaxiFry,150.00
+p1239,"Toddler Learning Toy (Musical Instrument)",Kids & Baby,Toys,MusicToy,30.00
+p1240,"Smart Home Smart Lock (Bluetooth & Keypad)",Home & Kitchen,Home Security,BluetoothKeypadLock,220.00
+p1241,"Exercise Bands (Loop Set, Fabric)",Sports & Outdoors,Fitness Accessories,FabricLoopSet,28.00
+p1242,"Bluetooth Headphones (Over-Ear, Noise Cancelling)",Electronics,Audio,QuietOverEar,140.00
+p1243,"Men's Dress Pants (Pleated)",Apparel,Men's Clothing,PleatedPants,68.00
+p1244,"Organic Maple Syrup (Golden Delicate)",Groceries,Sweeteners,GoldenMaple,16.00
+p1245,"Ceramic Coffee Mug (Travel)",Home & Kitchen,Tableware,TravelMug,15.00
+p1246,"Baby Playard (Nursery Center, Deluxe)",Kids & Baby,Baby Gear,DeluxeNursery,280.00
+p1247,"Smart Home Carbon Monoxide Detector (Wi-Fi, Battery)",Home & Kitchen,Home Security,WiFiBatteryCO,95.00
+p1248,"Adjustable Jump Rope (Weighted Handles, Digital)",Sports & Outdoors,Cardio Equipment,DigitalWeightedJump,35.00
+p1249,"Portable Bluetooth Speaker (Compact, High Fidelity)",Electronics,Audio,MiniHiFiBoom,90.00
+p1250,"Women's Casual Jacket (Lightweight, Hooded)",Apparel,Outerwear,LightHoodedJacket,65.00
+p1251,"Organic Whole Grain Cereal (Low Sugar)",Groceries,Breakfast Cereals,LowSugarCrunch,7.00
+p1252,"Handheld Steamer (Portable)",Home & Kitchen,Small Appliances,PortableSteam,30.00
+p1253,"Kids' Stuffed Animal (Interactive)",Kids & Baby,Toys,InteractiveFriend,50.00
+p1254,"Outdoor Solar Path Lights (Motion Sensor)",Home & Garden,Outdoor Lighting,MotionPath,35.00
+p1255,"Hiking Backpack (Ultralight, Waterproof)",Sports & Outdoors,Hiking Gear,LightWaterproofPack,110.00
+p1256,"USB-C Hub (7-in-1)",Electronics,Computer Peripherals,SevenInOneHub,45.00
+p1257,"Men's Casual Shorts (Hybrid)",Apparel,Men's Clothing,HybridShorts,40.00
+p1258,"Organic Dried Mixed Berries (Unsweetened)",Groceries,Dried Fruit,UnsweetMixedBerry,13.00
+p1259,"Silicone Oven Mitts (Set)",Home & Kitchen,Bakeware,OvenMittSet,22.00
+p1260,"Baby Teething Toy (Organic Wood)",Kids & Baby,Baby Gear,WoodTeethe,15.00
+p1261,"Smart Home Leak Detector (Water Sensor)",Home & Kitchen,Home Security,WaterSensor,25.00
+p1262,"Pilates Ring (Dual Grip)",Sports & Outdoors,Fitness Accessories,DualGripRing,22.00
+p1263,"Portable Media Player (Video, Touchscreen)",Electronics,Home Theater,TouchVideoGo,130.00
+p1264,"Women's Knit Cardigan (Long, Open Front)",Apparel,Sweaters & Cardigans,LongOpenCozy,75.00
+p1265,"Canned Diced Tomatoes (Organic)",Groceries,Canned Goods,OrganicDiced,2.80
+p1266,"Electric Pressure Cooker (Smart, Large)",Home & Kitchen,Cookware,SmartLargeCooker,199.00
+p1267,"Children's Storybook (Interactive, Personalized)",Books,Kids' Books,InteractiveMyStory,45.00
+p1268,"Garden Hand Cultivator (Stainless Steel)",Home & Garden,Gardening Tools,SteelCultivate,15.00
+p1269,"Running Belt (Waterproof, Phone)",Sports & Outdoors,Running Accessories,WaterproofPhoneRun,25.00
+p1270,"Gaming Mouse (Wired, High DPI)",Electronics,Gaming Accessories,HighDPIMouse,55.00
+p1271,"Men's Athletic T-Shirt (Long Sleeve)",Apparel,Activewear,LongSleeveTee,28.00
+p1272,"Organic BBQ Sauce (Spicy)",Groceries,Condiments,SpicyGrillMaster,7.00
+p1273,"Electric Griddle (Ceramic, Large)",Home & Kitchen,Small Appliances,LargeCeramicGrill,70.00
+p1274,"Kids' Art Set (Drawing & Painting)",Kids & Baby,Crafts,DrawPaintSet,35.00
+p1275,"Outdoor Solar Spotlights (RGB)",Home & Garden,Outdoor Lighting,RGBSlots,45.00
+p1276,"Fitness Resistance Bands (Fabric, Heavy)",Sports & Outdoors,Fitness Accessories,HeavyFabricLoop,32.00
+p1277,"USB-C to VGA + HDMI + Ethernet Adapter",Electronics,Computer Peripherals,AllInOneDisplay,40.00
+p1278,"Women's Espadrille Wedges",Apparel,Footwear,EspadrilleWedges,55.00
+p1279,"Organic Black Beans (Dried, Bulk)",Groceries,Canned Goods,BulkBlackBeans,5.00
+p1280,"Water Flosser (Travel)",Health & Personal Care,Oral Care,TravelFloss,50.00
+p1281,"Kids' Play Tent (Princess Castle)",Kids & Baby,Outdoor Play,PrincessCastle,55.00
+p1282,"Smart Home Security Camera (Outdoor, Fixed)",Home & Kitchen,Home Security,FixedOutdoor,180.00
+p1283,"Yoga Mat (Cork)",Sports & Outdoors,Yoga Accessories,CorkYoga,45.00
+p1284,"VR Headset (Standalone, High Res)",Electronics,Gaming Accessories,HighResVR,599.00
+p1285,"Men's Trench Coat (Waterproof)",Apparel,Outerwear,WaterproofTrench,150.00
+p1286,"Organic Whole Coffee Beans (Light Roast)",Groceries,Beverages,LightWhole,19.00
+p1287,"Stand Mixer (Glass Bowl)",Home & Kitchen,Small Appliances,GlassMixer,220.00
+p1288,"Baby Activity Cube (Wooden)",Kids & Baby,Toys,WoodCubeActivity,40.00
+p1289,"Smart Home Smart Lock (Touchscreen, Wi-Fi)",Home & Kitchen,Home Security,WiFiTouchLock,350.00
+p1290,"Weight Bench (Adjustable, Foldable)",Sports & Outdoors,Strength Training,FoldAdjustBench,220.00
+p1291,"Portable Photo Printer (Wireless, Bluetooth)",Electronics,Printers,BluetoothPrint,160.00
+p1292,"Women's Athletic Shorts (Running, Pocket)",Apparel,Activewear,PocketRunShorts,30.00
+p1293,"Organic Honey (Raw, Unfiltered)",Groceries,Sweeteners,RawHoney,18.00
+p1294,"Ceramic Bakeware Set (Rectangular)",Home & Kitchen,Bakeware,RectBakeSet,50.00
+p1295,"Toddler Learning Toy (Shape Sorter, Wooden)",Kids & Baby,Toys,WoodShapeMaster,25.00
+p1296,"Smart Home Smart Plug (Energy Monitoring)",Home & Kitchen,Smart Home,EnergyPlug,20.00
+p1297,"Dumbbell Set (Adjustable, 50lbs)",Sports & Outdoors,Strength Training,Adjustable50,180.00
+p1298,"Gaming Chair (Ergonomic, High Back)",Electronics,Gaming Accessories,HighBackErgo,280.00
+p1299,"Men's Casual Shirt (Denim, Short Sleeve)",Apparel,Men's Clothing,ShortDenim,45.00
+p1300,"Organic Chia Seeds (Bulk)",Groceries,Superfoods,BulkChia,15.00
+p1301,"Water Filter Pitcher (Large, Alkaline)",Home & Kitchen,Kitchenware,LargeAlkaline,50.00
+p1302,"Baby Food Processor (Steamer & Blender)",Kids & Baby,Feeding,SteamBlendPro,70.00
+p1303,"Portable Monitor (Gaming, 240Hz)",Electronics,Monitors,GameScreen240,350.00
+p1304,"Women's Winter Gloves (Waterproof)",Apparel,Accessories,WaterproofGloves,35.00
+p1305,"Organic Dried Figs (Turkish)",Groceries,Dried Fruit,TurkishFigs,15.00
+p1306,"Reusable Produce Bags (Organic Cotton)",Home & Kitchen,Food Storage,OrganicCottonBags,18.00
+p1307,"Kids' Balance Bike (Adjustable)",Kids & Baby,Outdoor Play,AdjustBalance,90.00
+p1308,"Hiking Boots (Waterproof)",Sports & Outdoors,Footwear,WaterproofTrail,130.00
+p1309,"USB-C to Ethernet Adapter (USB 3.0)",Electronics,Computer Peripherals,USB3Ethernet,25.00
+p1310,"Women's Winter Coat (Parka Style)",Apparel,Outerwear,ParkaWarm,160.00
+p1311,"Organic Tomato Paste (Double Concentrated)",Groceries,Canned Goods,DoubleTomato,4.00
+p1312,"Espresso Machine (Semi-Automatic, PID)",Home & Kitchen,Small Appliances,PIDBrew,400.00
+p1313,"Toddler Art Easel (Double-Sided, Magnetic, Adjustable)",Kids & Baby,Crafts,AllInOneArt,90.00
+p1314,"Smart Home Water Sensor (Temperature, Humidity, Siren)",Home & Kitchen,Smart Home,AllInOneLeak,60.00
+p1315,"Foam Roller (Extra Long)",Sports & Outdoors,Recovery,ExtraLongRoll,40.00
+p1316,"Portable Power Bank (Wireless Charging, Fast Charge)",Electronics,Mobile Accessories,WirelessFastCharge,60.00
+p1317,"Women's Yoga Mat (Extra Thick)",Apparel,Activewear,ThickYogaMat,35.00
+p1318,"Gluten-Free Pasta (Brown Rice)",Groceries,Grains & Pasta,BrownRicePasta,5.00
+p1319,"Digital Kitchen Scale (Baking, Precision)",Home & Kitchen,Kitchenware,PrecisionBakeScale,38.00
+p1320,"Baby Bouncer (Music, Vibrations, Lights)",Kids & Baby,Baby Gear,LightVibeBouncer,95.00
+p1321,"Wireless Charging Stand (Multi-device, Fast Charge)",Electronics,Mobile Accessories,MultiFastCharge,45.00
+p1322,"Men's Casual Boots (Desert)",Apparel,Footwear,DesertStride,85.00
+p1323,"Organic Canned Tomatoes (San Marzano)",Groceries,Canned Goods,SanMarzano,4.00
+p1324,"Silicone Baking Mat (Non-Stick, Large)",Home & Kitchen,Bakeware,LargeNonStick,20.00
+p1325,"Kids' Play Tent (Rocket Ship)",Kids & Baby,Outdoor Play,RocketFun,60.00
+p1326,"Outdoor Patio Dining Set (Aluminum)",Home & Garden,Patio Furniture,AluminumDine,400.00
+p1327,"Fitness Tracker (GPS, HR, Sleep)",Electronics,Wearable Technology,AllInOneFit,199.00
+p1328,"Women's Fleece Jacket (Quarter Zip, Hooded)",Apparel,Outerwear,HoodedQuarterFleece,55.00
+p1329,"Canned Mixed Vegetables (Low Sodium)",Groceries,Canned Goods,LowSaltMixedVeg,2.20
+p1330,"Air Fryer (Smart, Digital, Large)",Home & Kitchen,Small Appliances,SmartDigitalLarge,170.00
+p1331,"Toddler Learning Puzzle (Alphabet)",Kids & Baby,Toys,AlphabetLearn,22.00
+p1332,"Smart Home Smart Lock (Wi-Fi, Fingerprint)",Home & Kitchen,Home Security,WiFiFingerprintLock,380.00
+p1333,"Exercise Bands (Resistance Loop Set, Heavy Duty)",Sports & Outdoors,Fitness Accessories,HeavyDutyLoop,35.00
+p1334,"Bluetooth Headphones (On-Ear, Noise Cancelling)",Electronics,Audio,QuietOnEar,80.00
+p1335,"Men's Dress Pants (Wool Blend)",Apparel,Men's Clothing,WoolPants,75.00
+p1336,"Organic Agave Nectar (Light)",Groceries,Sweeteners,LightSweet,9.50
+p1337,"Ceramic Dinner Plate (Set of 4)",Home & Kitchen,Tableware,FourPlates,40.00
+p1338,"Baby Playard (Bassinet, Changing Station, Music)",Kids & Baby,Baby Gear,MusicPlayard,280.00
+p1339,"Smart Home Carbon Monoxide Detector (Wi-Fi, Connected)",Home & Kitchen,Home Security,WiFiConnectedCO,110.00
+p1340,"Adjustable Jump Rope (Steel Cable, Weighted)",Sports & Outdoors,Cardio Equipment,WeightedSteelJump,30.00
+p1341,"Portable Bluetooth Speaker (Waterproof, High Fidelity)",Electronics,Audio,AquaHiFiBoom,130.00
+p1342,"Women's Casual Jacket (Rain, Hooded)",Apparel,Outerwear,HoodedRainProtect,75.00
+p1343,"Organic Whole Grain Cereal (Protein)",Groceries,Breakfast Cereals,ProteinCrunch,9.00
+p1344,"Handheld Steamer (Garment & Fabric)",Home & Kitchen,Small Appliances,FabricSteam,35.00
+p1345,"Kids' Stuffed Animal (Musical)",Kids & Baby,Toys,MusicalFriend,28.00
+p1346,"Outdoor Solar Path Lights (Decorative, Motion Sensor)",Home & Garden,Outdoor Lighting,DecoMotionPath,40.00
+p1347,"Hiking Backpack (Internal Frame, Waterproof)",Sports & Outdoors,Hiking Gear,WaterproofInternalFrame,160.00
+p1348,"USB-C Hub (10-in-1)",Electronics,Computer Peripherals,TenInOneHub,60.00
+p1349,"Men's Casual Shorts (Hybrid, Quick Dry)",Apparel,Men's Clothing,QuickDryHybrid,45.00
+p1350,"Organic Dried Mixed Fruit (No Sugar Added)",Groceries,Dried Fruit,NoSugarFruitMedley,16.00
+p1351,"Silicone Oven Mitts (Heat Resistant, Long)",Home & Kitchen,Bakeware,ProLongHeatGuard,25.00
+p1352,"Baby Teething Bibs (Organic Cotton)",Kids & Baby,Baby Gear,OrganicTeetheBibs,22.00
+p1353,"Smart Home Leak Detector (Siren, App Enabled)",Home & Kitchen,Home Security,SirenAppLeakPro,70.00
+p1354,"Pilates Bar Kit (with Resistance Bands)",Sports & Outdoors,Fitness Equipment,BarBandFit,60.00
+p1355,"Portable Media Player (MP4)",Electronics,Home Theater,MP4Player,80.00
+p1356,"Women's Knit Cardigan (Chunky, Long)",Apparel,Sweaters & Cardigans,LongChunkyCozy,80.00
+p1357,"Canned Diced Carrots (Organic)",Groceries,Canned Goods,OrganicDicedCarrots,2.00
+p1358,"Electric Pressure Cooker (Wifi Enabled, Large)",Home & Kitchen,Cookware,WiFiLargeCooker,220.00
+p1359,"Children's Storybook (Personalized, Softcover)",Books,Kids' Books,MySoftcoverStory,30.00
+p1360,"Garden Hand Cultivator (Ergonomic, Stainless Steel)",Home & Garden,Gardening Tools,ErgoSteelCultivate,18.00
+p1361,"Running Belt (Phone Holder, Waterproof)",Sports & Outdoors,Running Accessories,WaterproofPhoneRunPro,30.00
+p1362,"Gaming Mouse (Wireless, RGB, High DPI)",Electronics,Gaming Accessories,WirelessChromaHighDPI,99.00
+p1363,"Men's Athletic T-Shirt (Compression, Long Sleeve)",Apparel,Activewear,LongCompTee,35.00
+p1364,"Organic BBQ Sauce (Sweet & Smoky)",Groceries,Condiments,SweetSmokyGrill,7.50
+p1365,"Electric Griddle (Ceramic, Removable Plates)",Home & Kitchen,Small Appliances,CeramicEasyCleanGrill,75.00
+p1366,"Kids' Art Set (Drawing, Painting, Crafts)",Kids & Baby,Crafts,AllInOneArtSet,45.00
+p1367,"Outdoor Solar Spotlights (RGB, Motion Sensor)",Home & Garden,Outdoor Lighting,RGBSlotsMotion,55.00
+p1368,"Fitness Resistance Bands (Heavy Set, Fabric)",Sports & Outdoors,Fitness Accessories,HeavyFabricSet,40.00
+p1369,"USB-C to VGA + HDMI + Ethernet + USB Hub",Electronics,Computer Peripherals,UltimateHub,50.00
+p1370,"Women's Espadrille Flats",Apparel,Footwear,EspadrilleFlats,48.00
+p1371,"Organic Black Beans (Canned, Low Sodium)",Groceries,Canned Goods,LowSaltCannedBlack,2.80
+p1372,"Water Flosser (Countertop, Advanced)",Health & Personal Care,Oral Care,AdvancedCounterFloss,85.00
+p1373,"Kids' Play Tent (Fire Truck)",Kids & Baby,Outdoor Play,FireTruckFun,65.00
+p1374,"Smart Home Security Camera (Outdoor, Fixed, 4K)",Home & Kitchen,Home Security,4KFixedOutdoor,250.00
+p1375,"Yoga Mat (Cork, Extra Thick)",Sports & Outdoors,Yoga Accessories,ThickCorkYoga,55.00
+p1376,"VR Headset (PC Compatible, High Refresh Rate)",Electronics,Gaming Accessories,HighRefreshPCVR,750.00
+p1377,"Men's Trench Coat (Wool Blend)",Apparel,Outerwear,WoolTrench,160.00
+p1378,"Organic Whole Coffee Beans (Dark Roast, Fair Trade)",Groceries,Beverages,FairTradeDarkWhole,24.00
+p1379,"Stand Mixer (Professional, Large Capacity)",Home & Kitchen,Small Appliances,ProMaxiMixer,300.00
+p1380,"Baby Activity Jumper (with Lights & Sounds)",Kids & Baby,Baby Gear,LightSoundJumper,110.00
+p1381,"Smart Home Smart Lock (Touchscreen, Wi-Fi, Fingerprint)",Home & Kitchen,Home Security,AllInOneSmartLock,450.00
+p1382,"Weight Bench (Adjustable, Foldable, with Rack)",Sports & Outdoors,Strength Training,RackFoldBench,280.00
+p1383,"Portable Photo Printer (Wireless, Bluetooth, Zink)",Electronics,Printers,ZinkPrint,180.00
+p1384,"Women's Athletic Shorts (Running, Spandex)",Apparel,Activewear,SpandexRunShorts,25.00
+p1385,"Organic Honey (Local, Raw)",Groceries,Sweeteners,LocalRawHoney,20.00
+p1386,"Ceramic Bakeware Set (Round, Lids)",Home & Kitchen,Bakeware,RoundLidBakeSet,60.00
+p1387,"Toddler Learning Toy (Stacking Cups)",Kids & Baby,Toys,CupStack,15.00
+p1388,"Smart Home Smart Plug (Energy Monitoring, Wi-Fi)",Home & Kitchen,Smart Home,WiFiEnergyPlug,25.00
+p1389,"Dumbbell Set (Adjustable, 70lbs)",Sports & Outdoors,Strength Training,Adjustable70,250.00
+p1390,"Gaming Chair (Racing Style, Fabric)",Electronics,Gaming Accessories,FabricRaceChair,280.00
+p1391,"Men's Casual Shirt (Plaid, Long Sleeve)",Apparel,Men's Clothing,LongPlaid,48.00
+p1392,"Organic Chia Seeds (White, Bulk)",Groceries,Superfoods,BulkWhiteChia,18.00
+p1393,"Water Filter Pitcher (Large, Alkaline, LED)",Home & Kitchen,Kitchenware,LEDAlkaline,55.00
+p1394,"Baby Food Processor (Steamer & Blender, Large)",Kids & Baby,Feeding,LargeSteamBlendPro,90.00
+p1395,"Portable Monitor (Gaming, 240Hz, HDR)",Electronics,Monitors,HDRGameScreen240,420.00
+p1396,"Women's Winter Gloves (Waterproof, Touchscreen)",Apparel,Accessories,WaterproofTouchGloves,40.00
+p1397,"Organic Dried Figs (Turkish, Organic)",Groceries,Dried Fruit,OrganicTurkishFigs,18.00
+p1398,"Reusable Produce Bags (Organic Cotton, Set of 10)",Home & Kitchen,Food Storage,OrganicCotton10,25.00
+p1399,"Kids' Balance Bike (Adjustable, Lightweight)",Kids & Baby,Outdoor Play,LightAdjustBalance,100.00
+p1400,"Hiking Boots (Waterproof, Leather)",Sports & Outdoors,Footwear,LeatherWaterproofTrail,150.00
+p1401,"USB-C to Ethernet Adapter (Gigabit, USB 3.1)",Electronics,Computer Peripherals,USB31Gigabit,35.00
+p1402,"Women's Winter Coat (Parka Style, Down Fill)",Apparel,Outerwear,DownParkaWarm,220.00
+p1403,"Organic Tomato Paste (Double Concentrated, Organic)",Groceries,Canned Goods,OrganicDoubleTomato,4.50
+p1404,"Espresso Machine (Semi-Automatic, PID, Dual Boiler)",Home & Kitchen,Small Appliances,DualBoilerBrew,600.00
+p1405,"Toddler Art Easel (Multi-Functional, Magnetic, Adjustable)",Kids & Baby,Crafts,AllInOneArtPro,110.00
+p1406,"Smart Home Water Sensor (Temperature, Humidity, Siren, App)",Home & Kitchen,Smart Home,AllInOneLeakPro,80.00
+p1407,"Foam Roller (Extra Long, Textured)",Sports & Outdoors,Recovery,ExtraLongTextureRoll,45.00
+p1408,"Portable Power Bank (Wireless Charging, Fast Charge, Large)",Electronics,Mobile Accessories,LargeWirelessFastCharge,80.00
+p1409,"Women's Yoga Mat (Extra Thick, Non-Slip)",Apparel,Activewear,ThickNonSlipYogaMat,40.00
+p1410,"Gluten-Free Pasta (Quinoa)",Groceries,Grains & Pasta,QuinoaPasta,5.50
+p1411,"Digital Kitchen Scale (Baking, Precision, Backlit)",Home & Kitchen,Kitchenware,BacklitPrecisionBake,45.00
+p1412,"Baby Bouncer (Music, Vibrations, Lights, Remote)",Kids & Baby,Baby Gear,RemoteVibeBouncer,110.00
+p1413,"Wireless Charging Stand (Multi-device, Fast Charge, Vertical)",Electronics,Mobile Accessories,VerticalMultiFastCharge,55.00
+p1414,"Men's Casual Boots (Chukka, Suede)",Apparel,Footwear,SuedeChukkaStyle,95.00
+p1415,"Organic Canned Tomatoes (San Marzano, Organic)",Groceries,Canned Goods,OrganicSanMarzano,4.50
+p1416,"Silicone Baking Mat (Non-Stick, Set of 2)",Home & Kitchen,Bakeware,DuoNonStick,25.00
+p1417,"Kids' Play Tent (Rocket Ship, Large)",Kids & Baby,Outdoor Play,LargeRocketFun,75.00
+p1418,"Outdoor Patio Dining Set (Wicker)",Home & Garden,Patio Furniture,WickerDine,450.00
+p1419,"Fitness Tracker (GPS, HR, Sleep, OLED)",Electronics,Wearable Technology,OLEDAllInOneFit,249.00
+p1420,"Women's Fleece Jacket (Full Zip, Hooded, Warm)",Apparel,Outerwear,WarmHoodedZipFleece,70.00
+p1421,"Canned Mixed Vegetables (Low Sodium, Organic)",Groceries,Canned Goods,OrganicLowSaltMixedVeg,2.50
+p1422,"Air Fryer (Smart, Digital, Large, App Enabled)",Home & Kitchen,Small Appliances,AppSmartDigitalLarge,199.00
+p1423,"Toddler Learning Puzzle (Numbers)",Kids & Baby,Toys,NumberLearn,25.00
+p1424,"Smart Home Smart Lock (Wi-Fi, Fingerprint, Keypad)",Home & Kitchen,Home Security,AllInOneWiFiLock,420.00
+p1425,"Exercise Bands (Resistance Loop Set, Heavy Duty, Fabric)",Sports & Outdoors,Fitness Accessories,HeavyDutyFabricLoopSet,45.00
+p1426,"Bluetooth Headphones (Over-Ear, Noise Cancelling, Hi-Res)",Electronics,Audio,HiResQuietOverEar,180.00
+p1427,"Men's Dress Pants (Wool Blend, Slim Fit)",Apparel,Men's Clothing,SlimWoolPants,80.00
+p1428,"Organic Agave Nectar (Dark, Organic)",Groceries,Sweeteners,OrganicDarkSweet,11.00
+p1429,"Ceramic Dinner Plate (Set of 6)",Home & Kitchen,Tableware,SixPlates,55.00
+p1430,"Baby Playard (Bassinet, Changing Station, Music, Mobile)",Kids & Baby,Baby Gear,MobileMusicPlayard,320.00
+p1431,"Smart Home Carbon Monoxide Detector (Wi-Fi, Connected, Battery, App)",Home & Kitchen,Home Security,AppWiFiConnectedCO,120.00
+p1432,"Adjustable Jump Rope (Steel Cable, Weighted, Digital, App)",Sports & Outdoors,Cardio Equipment,AppDigitalWeightedJump,40.00
+p1433,"Portable Bluetooth Speaker (Waterproof, High Fidelity, Large)",Electronics,Audio,LargeAquaHiFiBoom,150.00
+p1434,"Women's Casual Jacket (Rain, Hooded, Packable)",Apparel,Outerwear,PackableHoodedRain,85.00
+p1435,"Organic Whole Grain Cereal (Protein, Low Sugar)",Groceries,Breakfast Cereals,ProteinLowSugarCrunch,9.50
+p1436,"Handheld Steamer (Garment & Fabric, Portable)",Home & Kitchen,Small Appliances,PortableFabricSteam,40.00
+p1437,"Kids' Stuffed Animal (Interactive, Large)",Kids & Baby,Toys,LargeInteractiveFriend,60.00
+p1438,"Outdoor Solar Path Lights (Decorative, Motion Sensor, Smart)",Home & Garden,Outdoor Lighting,SmartDecoMotionPath,50.00
+p1439,"Hiking Backpack (Internal Frame, Waterproof, Large)",Sports & Outdoors,Hiking Gear,LargeWaterproofInternalFrame,180.00
+p1440,"USB-C Hub (12-in-1)",Electronics,Computer Peripherals,TwelveInOneHub,75.00
+p1441,"Men's Casual Shorts (Hybrid, Quick Dry, Stretch)",Apparel,Men's Clothing,StretchHybridShorts,50.00
+p1442,"Organic Dried Mixed Fruit (No Sugar Added, Organic)",Groceries,Dried Fruit,OrganicNoSugarFruitMedley,18.00
+p1443,"Silicone Oven Mitts (Heat Resistant, Long, Set)",Home & Kitchen,Bakeware,ProLongHeatGuardSet,30.00
+p1444,"Baby Teething Toy (Organic Wood, Set)",Kids & Baby,Baby Gear,WoodTeetheSet,20.00
+p1445,"Smart Home Leak Detector (Water Sensor, Siren, App)",Home & Kitchen,Home Security,WaterSirenAppLeak,80.00
+p1446,"Pilates Bar Kit (with Resistance Bands, Deluxe)",Sports & Outdoors,Fitness Equipment,DeluxeBarBandFit,75.00
+p1447,"Portable Media Player (MP4, Touchscreen)",Electronics,Home Theater,TouchMP4Player,100.00
+p1448,"Women's Knit Cardigan (Chunky, Long, Hooded)",Apparel,Sweaters & Cardigans,HoodedChunkyCozy,90.00
+p1449,"Canned Diced Tomatoes (Organic, Low Sodium)",Groceries,Canned Goods,OrganicLowSaltDiced,3.00
+p1450,"Electric Pressure Cooker (Wifi Enabled, Large, Multi-function)",Home & Kitchen,Cookware,WiFiMultiLargeCooker,250.00
+p1451,"Children's Storybook (Interactive, Personalized, Hardcover)",Books,Kids' Books,InteractiveMyHardcoverStory,50.00
+p1452,"Garden Hand Cultivator (Stainless Steel, Ergonomic, Set)",Home & Garden,Gardening Tools,ErgoSteelCultivateSet,25.00
+p1453,"Running Belt (Phone Holder, Waterproof, Reflective)",Sports & Outdoors,Running Accessories,ReflectWaterproofPhoneRun,35.00
+p1454,"Gaming Mouse (Wireless, RGB, High DPI, Programmable)",Electronics,Gaming Accessories,ProgrammableChromaHighDPI,110.00
+p1455,"Men's Athletic T-Shirt (Compression, Long Sleeve, Quick Dry)",Apparel,Activewear,QuickDryLongCompTee,40.00
+p1456,"Organic BBQ Sauce (Sweet & Smoky, Organic)",Groceries,Condiments,OrganicSweetSmokyGrill,8.00
+p1457,"Electric Griddle (Ceramic, Removable Plates, Large)",Home & Kitchen,Small Appliances,LargeCeramicEasyCleanGrill,85.00
+p1458,"Kids' Art Set (Drawing, Painting, Crafts, Deluxe)",Kids & Baby,Crafts,DeluxeAllInOneArtSet,55.00
+p1459,"Outdoor Solar Spotlights (RGB, Motion Sensor, Smart, 4-pack)",Home & Garden,Outdoor Lighting,SmartRGBSlotsMotion4Pack,70.00
+p1460,"Fitness Resistance Bands (Heavy Set, Fabric, Loop)",Sports & Outdoors,Fitness Accessories,HeavyFabricLoopSet,45.00
+p1461,"USB-C to VGA + HDMI + Ethernet + USB Hub (Portable)",Electronics,Computer Peripherals,PortableUltimateHub,65.00
+p1462,"Women's Espadrille Sandals (Platform)",Apparel,Footwear,PlatformEspadrille,60.00
+p1463,"Organic Black Beans (Canned, Low Sodium, Organic)",Groceries,Canned Goods,OrganicLowSaltCannedBlack,3.00
+p1464,"Water Flosser (Countertop, Advanced, Family Pack)",Health & Personal Care,Oral Care,FamilyAdvancedCounterFloss,100.00
+p1465,"Kids' Play Tent (Princess Castle, Large)",Kids & Baby,Outdoor Play,LargePrincessCastle,75.00
+p1466,"Smart Home Security Camera (Outdoor, Fixed, 4K, Night Vision)",Home & Kitchen,Home Security,NightVision4KFixedOutdoor,280.00
+p1467,"Yoga Mat (Cork, Extra Thick, Non-Slip)",Sports & Outdoors,Yoga Accessories,NonSlipThickCorkYoga,65.00
+p1468,"VR Headset (PC Compatible, High Refresh Rate, Wide FOV)",Electronics,Gaming Accessories,WideFOVHighRefreshPCVR,850.00
+p1469,"Men's Trench Coat (Wool Blend, Long)",Apparel,Outerwear,LongWoolTrench,180.00
+p1470,"Organic Whole Coffee Beans (Dark Roast, Fair Trade, Organic)",Groceries,Beverages,OrganicFairTradeDarkWhole,28.00
+p1471,"Stand Mixer (Professional, Large Capacity, Glass Bowl)",Home & Kitchen,Small Appliances,ProMaxiGlassMixer,350.00
+p1472,"Baby Activity Jumper (with Lights & Sounds, Adjustable)",Kids & Baby,Baby Gear,AdjustLightSoundJumper,120.00
+p1473,"Smart Home Smart Lock (Touchscreen, Wi-Fi, Fingerprint, Keypad, App)",Home & Kitchen,Home Security,AllInOneWiFiAppLock,500.00
+p1474,"Weight Bench (Adjustable, Foldable, with Rack, Deluxe)",Sports & Outdoors,Strength Training,DeluxeRackFoldBench,320.00
+p1475,"Portable Photo Printer (Wireless, Bluetooth, Zink, Rechargeable)",Electronics,Printers,RechargeZinkPrint,200.00
+p1476,"Women's Athletic Shorts (Running, Spandex, Pocket)",Apparel,Activewear,PocketSpandexRunShorts,30.00
+p1477,"Organic Honey (Local, Raw, Unfiltered)",Groceries,Sweeteners,LocalRawUnfilteredHoney,22.00
+p1478,"Ceramic Bakeware Set (Rectangular, Lids)",Home & Kitchen,Bakeware,RectLidBakeSet,65.00
+p1479,"Toddler Learning Toy (Stacking Cups, Eco-Friendly)",Kids & Baby,Toys,EcoCupStack,18.00
+p1480,"Smart Home Smart Plug (Energy Monitoring, Wi-Fi, Multi-pack)",Home & Kitchen,Smart Home,MultiWiFiEnergyPlug,40.00
+p1481,"Dumbbell Set (Adjustable, 90lbs)",Sports & Outdoors,Strength Training,Adjustable90,300.00
+p1482,"Gaming Chair (Racing Style, Fabric, Ergonomic)",Electronics,Gaming Accessories,ErgoFabricRaceChair,320.00
+p1483,"Men's Casual Shirt (Plaid, Long Sleeve, Flannel)",Apparel,Men's Clothing,FlannelLongPlaid,55.00
+p1484,"Organic Chia Seeds (Black, Bulk, Organic)",Groceries,Superfoods,OrganicBulkBlackChia,20.00
+p1485,"Water Filter Pitcher (Large, Alkaline, LED, Smart)",Home & Kitchen,Kitchenware,SmartLEDAlkaline,65.00
+p1486,"Baby Food Processor (Steamer & Blender, Large, Smart)",Kids & Baby,Feeding,SmartLargeSteamBlendPro,110.00
+p1487,"Portable Monitor (Gaming, 240Hz, HDR, FreeSync)",Electronics,Monitors,FreeSyncHDRGameScreen240,480.00
+p1488,"Women's Winter Gloves (Waterproof, Touchscreen, Insulated)",Apparel,Accessories,InsulatedWaterproofTouchGloves,45.00
+p1489,"Organic Dried Figs (Turkish, Organic, Sun-Dried)",Groceries,Dried Fruit,SunDriedOrganicTurkishFigs,20.00
+p1490,"Reusable Produce Bags (Organic Cotton, Set of 12)",Home & Kitchen,Food Storage,OrganicCotton12,28.00
+p1491,"Kids' Balance Bike (Adjustable, Lightweight, Aluminum)",Kids & Baby,Outdoor Play,AluminumLightAdjustBalance,120.00
+p1492,"Hiking Boots (Waterproof, Leather, High-Top)",Sports & Outdoors,Footwear,HighTopLeatherWaterproofTrail,170.00
+p1493,"USB-C to Ethernet Adapter (Gigabit, USB 3.1, Aluminum)",Electronics,Computer Peripherals,AluminumUSB31Gigabit,40.00
+p1494,"Women's Winter Coat (Parka Style, Down Fill, Hooded)",Apparel,Outerwear,HoodedDownParkaWarm,250.00
+p1495,"Organic Tomato Paste (Double Concentrated, Organic, Glass Jar)",Groceries,Canned Goods,GlassJarOrganicDoubleTomato,5.00
+p1496,"Espresso Machine (Semi-Automatic, PID, Dual Boiler, Rotary Pump)",Home & Kitchen,Small Appliances,RotaryPumpDualBoilerBrew,750.00
+p1497,"Toddler Art Easel (Multi-Functional, Magnetic, Adjustable, Double-Sided)",Kids & Baby,Crafts,AllInOneArtProDeluxe,130.00
+p1498,"Smart Home Water Sensor (Temperature, Humidity, Siren, App, Multi-sensor)",Home & Kitchen,Smart Home,MultiAllInOneLeakPro,100.00
+p1499,"Foam Roller (Extra Long, Textured, Vibrating)",Sports & Outdoors,Recovery,VibratingExtraLongTextureRoll,75.00

@@ -1,0 +1,6 @@
+# Ignore big datasets
+data/transactions_final.csv
+
+# Ignore temporary files
+*.log
+*.tmp

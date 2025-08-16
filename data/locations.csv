@@ -1,0 +1,701 @@
+locid,city,state_region,country
+loc001,New York,New York,United States
+loc002,Los Angeles,California,United States
+loc003,Chicago,Illinois,United States
+loc004,Houston,Texas,United States
+loc005,Phoenix,Arizona,United States
+loc006,Philadelphia,Pennsylvania,United States
+loc007,San Antonio,Texas,United States
+loc008,San Diego,California,United States
+loc009,Dallas,Texas,United States
+loc010,San Jose,California,United States
+loc011,Austin,Texas,United States
+loc012,Jacksonville,Florida,United States
+loc013,Fort Worth,Texas,United States
+loc014,Columbus,Ohio,United States
+loc015,Charlotte,North Carolina,United States
+loc016,Indianapolis,Indiana,United States
+loc017,Seattle,Washington,United States
+loc018,Denver,Colorado,United States
+loc019,Washington,District of Columbia,United States
+loc020,Boston,Massachusetts,United States
+loc021,Mumbai,Maharashtra,India
+loc022,Delhi,Delhi,India
+loc023,Bengaluru,Karnataka,India
+loc024,Chennai,Tamil Nadu,India
+loc025,Kolkata,West Bengal,India
+loc026,Hyderabad,Telangana,India
+loc027,Ahmedabad,Gujarat,India
+loc028,Pune,Maharashtra,India
+loc029,Jaipur,Rajasthan,India
+loc030,Lucknow,Uttar Pradesh,India
+loc031,Kanpur,Uttar Pradesh,India
+loc032,Nagpur,Maharashtra,India
+loc033,Indore,Madhya Pradesh,India
+loc034,Thane,Maharashtra,India
+loc035,Bhopal,Madhya Pradesh,India
+loc036,Visakhapatnam,Andhra Pradesh,India
+loc037,Patna,Bihar,India
+loc038,Vadodara,Gujarat,India
+loc039,Ghaziabad,Uttar Pradesh,India
+loc040,Ludhiana,Punjab,India
+loc041,Berlin,Berlin,Germany
+loc042,Hamburg,Hamburg,Germany
+loc043,Munich,Bavaria,Germany
+loc044,Cologne,North Rhine-Westphalia,Germany
+loc045,Frankfurt,Hesse,Germany
+loc046,Stuttgart,Baden-Württemberg,Germany
+loc047,Düsseldorf,North Rhine-Westphalia,Germany
+loc048,Leipzig,Saxony,Germany
+loc049,Dortmund,North Rhine-Westphalia,Germany
+loc050,Essen,North Rhine-Westphalia,Germany
+loc051,Bremen,Bremen,Germany
+loc052,Dresden,Saxony,Germany
+loc053,Hanover,Lower Saxony,Germany
+loc054,Nuremberg,Bavaria,Germany
+loc055,Duisburg,North Rhine-Westphalia,Germany
+loc056,Bochum,North Rhine-Westphalia,Germany
+loc057,Wuppertal,North Rhine-Westphalia,Germany
+loc058,Bielefeld,North Rhine-Westphalia,Germany
+loc059,Bonn,North Rhine-Westphalia,Germany
+loc060,Münster,North Rhine-Westphalia,Germany
+loc061,São Paulo,São Paulo,Brazil
+loc062,Rio de Janeiro,Rio de Janeiro,Brazil
+loc063,Brasília,Federal District,Brazil
+loc064,Salvador,Bahia,Brazil
+loc065,Fortaleza,Ceará,Brazil
+loc066,Belo Horizonte,Minas Gerais,Brazil
+loc067,Manaus,Amazonas,Brazil
+loc068,Curitiba,Paraná,Brazil
+loc069,Recife,Pernambuco,Brazil
+loc070,Porto Alegre,Rio Grande do Sul,Brazil
+loc071,Belém,Pará,Brazil
+loc072,Goiânia,Goiás,Brazil
+loc073,Guarulhos,São Paulo,Brazil
+loc074,Campinas,São Paulo,Brazil
+loc075,São Luís,Maranhão,Brazil
+loc076,Maceió,Alagoas,Brazil
+loc077,Duque de Caxias,Rio de Janeiro,Brazil
+loc078,Natal,Rio Grande do Norte,Brazil
+loc079,Campo Grande,Mato Grosso do Sul,Brazil
+loc080,Teresina,Piauí,Brazil
+loc081,Sydney,New South Wales,Australia
+loc082,Melbourne,Victoria,Australia
+loc083,Brisbane,Queensland,Australia
+loc084,Perth,Western Australia,Australia
+loc085,Adelaide,South Australia,Australia
+loc086,Gold Coast,Queensland,Australia
+loc087,Newcastle,New South Wales,Australia
+loc088,Canberra,Australian Capital Territory,Australia
+loc089,Sunshine Coast,Queensland,Australia
+loc090,Wollongong,New South Wales,Australia
+loc091,Geelong,Victoria,Australia
+loc092,Hobart,Tasmania,Australia
+loc093,Townsville,Queensland,Australia
+loc094,Cairns,Queensland,Australia
+loc095,Toowoomba,Queensland,Australia
+loc096,Darwin,Northern Territory,Australia
+loc097,Ballarat,Victoria,Australia
+loc098,Bendigo,Victoria,Australia
+loc099,Albury,New South Wales,Australia
+loc100,Launceston,Tasmania,Australia
+loc101,Mesa,Arizona,United States
+loc102,Virginia Beach,Virginia,United States
+loc103,Oakland,California,United States
+loc104,Minneapolis,Minnesota,United States
+loc105,Kansas City,Missouri,United States
+loc106,Miami,Florida,United States
+loc107,Orlando,Florida,United States
+loc108,Tampa,Florida,United States
+loc109,Portland,Oregon,United States
+loc110,Las Vegas,Nevada,United States
+loc111,Detroit,Michigan,United States
+loc112,St. Louis,Missouri,United States
+loc113,Milwaukee,Wisconsin,United States
+loc114,Baltimore,Maryland,United States
+loc115,Atlanta,Georgia,United States
+loc116,Raleigh,North Carolina,United States
+loc117,Omaha,Nebraska,United States
+loc118,Colorado Springs,Colorado,United States
+loc119,Sacramento,California,United States
+loc120,Long Beach,California,United States
+loc121,Virginia Beach,Virginia,United States
+loc122,Oakland,California,United States
+loc123,Minneapolis,Minnesota,United States
+loc124,Kansas City,Missouri,United States
+loc125,Miami,Florida,United States
+loc126,Orlando,Florida,United States
+loc127,Tampa,Florida,United States
+loc128,Portland,Oregon,United States
+loc129,Las Vegas,Nevada,United States
+loc130,Detroit,Michigan,United States
+loc131,St. Louis,Missouri,United States
+loc132,Milwaukee,Wisconsin,United States
+loc133,Baltimore,Maryland,United States
+loc134,Atlanta,Georgia,United States
+loc135,Raleigh,North Carolina,United States
+loc136,Omaha,Nebraska,United States
+loc137,Colorado Springs,Colorado,United States
+loc138,Sacramento,California,United States
+loc139,Long Beach,California,United States
+loc140,Nashville,Tennessee,United States
+loc141,El Paso,Texas,United States
+loc142,Oklahoma City,Oklahoma,United States
+loc143,Louisville,Kentucky,United States
+loc144,Memphis,Tennessee,United States
+loc145,Tucson,Arizona,United States
+loc146,Fresno,California,United States
+loc147,New Orleans,Louisiana,United States
+loc148,Cleveland,Ohio,United States
+loc149,Bakersfield,California,United States
+loc150,Honolulu,Hawaii,United States
+loc151,Anaheim,California,United States
+loc152,Santa Ana,California,United States
+loc153,Corpus Christi,Texas,United States
+loc154,Riverside,California,United States
+loc155,Lexington,Kentucky,United States
+loc156,Pittsburgh,Pennsylvania,United States
+loc157,Anchorage,Alaska,United States
+loc158,Cincinnati,Ohio,United States
+loc159,Henderson,Nevada,United States
+loc160,Greensboro,North Carolina,United States
+loc161,Plano,Texas,United States
+loc162,Newark,New Jersey,United States
+loc163,Durham,North Carolina,United States
+loc164,St. Petersburg,Florida,United States
+loc165,Laredo,Texas,United States
+loc166,Chandigarh,Chandigarh,India
+loc167,Bhubaneswar,Odisha,India
+loc168,Coimbatore,Tamil Nadu,India
+loc169,Mysuru,Karnataka,India
+loc170,Nashik,Maharashtra,India
+loc171,Kochi,Kerala,India
+loc172,Agra,Uttar Pradesh,India
+loc173,Varanasi,Uttar Pradesh,India
+loc174,Amritsar,Punjab,India
+loc175,Madurai,Tamil Nadu,India
+loc176,Jamshedpur,Jharkhand,India
+loc177,Jabalpur,Madhya Pradesh,India
+loc178,Allahabad,Uttar Pradesh,India
+loc179,Aurangabad,Maharashtra,India
+loc180,Rajkot,Gujarat,India
+loc181,Jodhpur,Rajasthan,India
+loc182,Gwalior,Madhya Pradesh,India
+loc183,Raipur,Chhattisgarh,India
+loc184,Meerut,Uttar Pradesh,India
+loc185,Faridabad,Haryana,India
+loc186,Srinagar,Jammu and Kashmir,India
+loc187,Ranchi,Jharkhand,India
+loc188,Dhanbad,Jharkhand,India
+loc189,Warangal,Telangana,India
+loc190,Bhiwandi,Maharashtra,India
+loc191,Bareilly,Uttar Pradesh,India
+loc192,Guwahati,Assam,India
+loc193,Surat,Gujarat,India
+loc194,Aligarh,Uttar Pradesh,India
+loc195,Moradabad,Uttar Pradesh,India
+loc196,Shahjahanpur,Uttar Pradesh,India
+loc197,Dehradun,Uttarakhand,India
+loc198,Puducherry,Puducherry,India
+loc199,Kollam,Kerala,India
+loc200,Thrissur,Kerala,India
+loc201,Kozhikode,Kerala,India
+loc202,Vijayawada,Andhra Pradesh,India
+loc203,Guntur,Andhra Pradesh,India
+loc204,Nellore,Andhra Pradesh,India
+loc205,Tirupati,Andhra Pradesh,India
+loc206,Mangaluru,Karnataka,India
+loc207,Hubballi,Karnataka,India
+loc208,Belagavi,Karnataka,India
+loc209,Shivamogga,Karnataka,India
+loc210,Kochi,Kerala,India
+loc211,Thiruvananthapuram,Kerala,India
+loc212,Vadodara,Gujarat,India
+loc213,Bhavnagar,Gujarat,India
+loc214,Jamnagar,Gujarat,India
+loc215,Gandhinagar,Gujarat,India
+loc216,Ajmer,Rajasthan,India
+loc217,Kota,Rajasthan,India
+loc218,Bikaner,Rajasthan,India
+loc219,Udaipur,Rajasthan,India
+loc220,Jaisalmer,Rajasthan,India
+loc221,Agra,Uttar Pradesh,India
+loc222,Ayodhya,Uttar Pradesh,India
+loc223,Mathura,Uttar Pradesh,India
+loc224,Meerut,Uttar Pradesh,India
+loc225,Saharanpur,Uttar Pradesh,India
+loc226,Durgapur,West Bengal,India
+loc227,Asansol,West Bengal,India
+loc228,Siliguri,West Bengal,India
+loc229,Howrah,West Bengal,India
+loc230,Dhanbad,Jharkhand,India
+loc231,Bokaro,Jharkhand,India
+loc232,Jamshedpur,Jharkhand,India
+loc233,Bhubaneswar,Odisha,India
+loc234,Cuttack,Odisha,India
+loc235,Rourkela,Odisha,India
+loc236,Ranchi,Jharkhand,India
+loc237,Patna,Bihar,India
+loc238,Gaya,Bihar,India
+loc239,Muzaffarpur,Bihar,India
+loc240,Bhagalpur,Bihar,India
+loc241,Noida,Uttar Pradesh,India
+loc242,Ghaziabad,Uttar Pradesh,India
+loc243,Gurugram,Haryana,India
+loc244,Faridabad,Haryana,India
+loc245,Panipat,Haryana,India
+loc246,Sonipat,Haryana,India
+loc247,Hisar,Haryana,India
+loc248,Karnal,Haryana,India
+loc249,Rohtak,Haryana,India
+loc250,Yamunanagar,Haryana,India
+loc251,Shimla,Himachal Pradesh,India
+loc252,Manali,Himachal Pradesh,India
+loc253,Dharamshala,Himachal Pradesh,India
+loc254,Kullu,Himachal Pradesh,India
+loc255,Ambala,Haryana,India
+loc256,Bhiwani,Haryana,India
+loc257,Kaithal,Haryana,India
+loc258,Kurukshetra,Haryana,India
+loc259,Palwal,Haryana,India
+loc260,Rewari,Haryana,India
+loc261,Solan,Himachal Pradesh,India
+loc262,Una,Himachal Pradesh,India
+loc263,Hamirpur,Himachal Pradesh,India
+loc264,Chamba,Himachal Pradesh,India
+loc265,Mandi,Himachal Pradesh,India
+loc266,Bilaspur,Himachal Pradesh,India
+loc267,Sirmour,Himachal Pradesh,India
+loc268,Kinnaur,Himachal Pradesh,India
+loc269,Lahaul and Spiti,Himachal Pradesh,India
+loc270,Kangra,Himachal Pradesh,India
+loc271,Jalandhar,Punjab,India
+loc272,Patiala,Punjab,India
+loc273,Amritsar,Punjab,India
+loc274,Bathinda,Punjab,India
+loc275,Hoshiarpur,Punjab,India
+loc276,Firozpur,Punjab,India
+loc277,Moga,Punjab,India
+loc278,Pathankot,Punjab,India
+loc279,Sangrur,Punjab,India
+loc280,Mohali,Punjab,India
+loc281,Wiesbaden,Hesse,Germany
+loc282,Gelsenkirchen,North Rhine-Westphalia,Germany
+loc283,Karlsruhe,Baden-Württemberg,Germany
+loc284,Mannheim,Baden-Württemberg,Germany
+loc285,Augsburg,Bavaria,Germany
+loc286,Krefeld,North Rhine-Westphalia,Germany
+loc287,Magdeburg,Saxony-Anhalt,Germany
+loc288,Rostock,Mecklenburg-Vorpommern,Germany
+loc289,Freiburg,Baden-Württemberg,Germany
+loc290,Erfurt,Thuringia,Germany
+loc291,Mainz,Rhineland-Palatinate,Germany
+loc292,Saarbrücken,Saarland,Germany
+loc293,Bochum,North Rhine-Westphalia,Germany
+loc294,Wuppertal,North Rhine-Westphalia,Germany
+loc295,Bielefeld,North Rhine-Westphalia,Germany
+loc296,Bonn,North Rhine-Westphalia,Germany
+loc297,Münster,North Rhine-Westphalia,Germany
+loc298,Aachen,North Rhine-Westphalia,Germany
+loc299,Chemnitz,Saxony,Germany
+loc300,Halle (Saale),Saxony-Anhalt,Germany
+loc301,Kiel,Schleswig-Holstein,Germany
+loc302,Kassel,Hesse,Germany
+loc303,Oberhausen,North Rhine-Westphalia,Germany
+loc304,Potsdam,Brandenburg,Germany
+loc305,Leverkusen,North Rhine-Westphalia,Germany
+loc306,Oldenburg,Lower Saxony,Germany
+loc307,Osnabrück,Lower Saxony,Germany
+loc308,Heidelberg,Baden-Württemberg,Germany
+loc309,Darmstadt,Hesse,Germany
+loc310,Regensburg,Bavaria,Germany
+loc311,Jena,Thuringia,Germany
+loc312,Fürth,Bavaria,Germany
+loc313,Ulm,Baden-Württemberg,Germany
+loc314,Heilbronn,Baden-Württemberg,Germany
+loc315,Pforzheim,Baden-Württemberg,Germany
+loc316,Wolfsburg,Lower Saxony,Germany
+loc317,Göttingen,Lower Saxony,Germany
+loc318,Reutlingen,Baden-Württemberg,Germany
+loc319,Koblenz,Rhineland-Palatinate,Germany
+loc320,Salzgitter,Lower Saxony,Germany
+loc321,Cuiabá,Mato Grosso,Brazil
+loc322,Florianópolis,Santa Catarina,Brazil
+loc323,João Pessoa,Paraíba,Brazil
+loc324,Aracaju,Sergipe,Brazil
+loc325,Palmas,Tocantins,Brazil
+loc326,Boa Vista,Roraima,Brazil
+loc327,Macapá,Amapá,Brazil
+loc328,Porto Velho,Rondônia,Brazil
+loc329,Rio Branco,Acre,Brazil
+loc330,Vitória,Espírito Santo,Brazil
+loc331,Natal,Rio Grande do Norte,Brazil
+loc332,São Luís,Maranhão,Brazil
+loc333,Maceió,Alagoas,Brazil
+loc334,Campo Grande,Mato Grosso do Sul,Brazil
+loc335,Teresina,Piauí,Brazil
+loc336,Petrolina,Pernambuco,Brazil
+loc337,Campina Grande,Paraíba,Brazil
+loc338,Feira de Santana,Bahia,Brazil
+loc339,Juiz de Fora,Minas Gerais,Brazil
+loc340,Uberlândia,Minas Gerais,Brazil
+loc341,Sorocaba,São Paulo,Brazil
+loc342,Jundiaí,São Paulo,Brazil
+loc343,São José dos Campos,São Paulo,Brazil
+loc344,Ribeirão Preto,São Paulo,Brazil
+loc345,Bauru,São Paulo,Brazil
+loc346,Piracicaba,São Paulo,Brazil
+loc347,Maringá,Paraná,Brazil
+loc348,Londrina,Paraná,Brazil
+loc349,Joinville,Santa Catarina,Brazil
+loc350,Blumenau,Santa Catarina,Brazil
+loc351,Cascavel,Paraná,Brazil
+loc352,Ponta Grossa,Paraná,Brazil
+loc353,São José do Rio Preto,São Paulo,Brazil
+loc354,Presidente Prudente,São Paulo,Brazil
+loc355,Franca,São Paulo,Brazil
+loc356,Limeira,São Paulo,Brazil
+loc357,Taubaté,São Paulo,Brazil
+loc358,Caxias do Sul,Rio Grande do Sul,Brazil
+loc359,Pelotas,Rio Grande do Sul,Brazil
+loc360,Santa Maria,Rio Grande do Sul,Brazil
+loc361,Armidale,New South Wales,Australia
+loc362,Coffs Harbour,New South Wales,Australia
+loc363,Port Macquarie,New South Wales,Australia
+loc364,Tamworth,New South Wales,Australia
+loc365,Wagga Wagga,New South Wales,Australia
+loc366,Bathurst,New South Wales,Australia
+loc367,Orange,New South Wales,Australia
+loc368,Dubbo,New South Wales,Australia
+loc369,Lismore,New South Wales,Australia
+loc370,Ballina,New South Wales,Australia
+loc371,Queanbeyan,New South Wales,Australia
+loc372,Nowra,New South Wales,Australia
+loc373,Goulburn,New South Wales,Australia
+loc374,Broken Hill,New South Wales,Australia
+loc375,Mildura,Victoria,Australia
+loc376,Shepparton,Victoria,Australia
+loc377,Warrnambool,Victoria,Australia
+loc378,Albury-Wodonga,Victoria,Australia
+loc379,Traralgon,Victoria,Australia
+loc380,Morwell,Victoria,Australia
+loc381,Wodonga,Victoria,Australia
+loc382,Horsham,Victoria,Australia
+loc383,Echuca,Victoria,Australia
+loc384,Sale,Victoria,Australia
+loc385,Bairnsdale,Victoria,Australia
+loc386,Benalla,Victoria,Australia
+loc387,Swan Hill,Victoria,Australia
+loc388,Colac,Victoria,Australia
+loc389,Bacchus Marsh,Victoria,Australia
+loc390,Hamilton,Victoria,Australia
+loc391,Gladstone,Queensland,Australia
+loc392,Hervey Bay,Queensland,Australia
+loc393,Bundaberg,Queensland,Australia
+loc394,Mackay,Queensland,Australia
+loc395,Rockhampton,Queensland,Australia
+loc396,Maryborough,Queensland,Australia
+loc397,Sunshine Coast,Queensland,Australia
+loc398,Cairns,Queensland,Australia
+loc399,Atherton,Queensland,Australia
+loc400,Innisfail,Queensland,Australia
+loc401,Warwick,Queensland,Australia
+loc402,Gympie,Queensland,Australia
+loc403,Dalby,Queensland,Australia
+loc404,Kingaroy,Queensland,Australia
+loc405,Charters Towers,Queensland,Australia
+loc406,Mount Isa,Queensland,Australia
+loc407,Port Augusta,South Australia,Australia
+loc408,Whyalla,South Australia,Australia
+loc409,Mount Gambier,South Australia,Australia
+loc410,Port Pirie,South Australia,Australia
+loc411,Victor Harbor,South Australia,Australia
+loc412,Gawler,South Australia,Australia
+loc413,Murray Bridge,South Australia,Australia
+loc414,Renmark,South Australia,Australia
+loc415,Berri,South Australia,Australia
+loc416,Clare,South Australia,Australia
+loc417,Naracoorte,South Australia,Australia
+loc418,Robe,South Australia,Australia
+loc419,Port Lincoln,South Australia,Australia
+loc420,Kadina,South Australia,Australia
+loc421,Bunbury,Western Australia,Australia
+loc422,Geraldton,Western Australia,Australia
+loc423,Kalgoorlie,Western Australia,Australia
+loc424,Albany,Western Australia,Australia
+loc425,Busselton,Western Australia,Australia
+loc426,Mandurah,Western Australia,Australia
+loc427,Karratha,Western Australia,Australia
+loc428,Broome,Western Australia,Australia
+loc429,Port Hedland,Western Australia,Australia
+loc430,Esperance,Western Australia,Australia
+loc431,Dunsborough,Western Australia,Australia
+loc432,Margaret River,Western Australia,Australia
+loc433,Narrogin,Western Australia,Australia
+loc434,Katanning,Western Australia,Australia
+loc435,Derby,Western Australia,Australia
+loc436,Kununurra,Western Australia,Australia
+loc437,Burnie,Tasmania,Australia
+loc438,Devonport,Tasmania,Australia
+loc439,Ulverstone,Tasmania,Australia
+loc440,Kingston,Tasmania,Australia
+loc441,Sorell,Tasmania,Australia
+loc442,Huonville,Tasmania,Australia
+loc443,Dodges Ferry,Tasmania,Australia
+loc444,Richmond,Tasmania,Australia
+loc445,St Helens,Tasmania,Australia
+loc446,Scottsdale,Tasmania,Australia
+loc447,Rosebery,Tasmania,Australia
+loc448,Queenstown,Tasmania,Australia
+loc449,Strahan,Tasmania,Australia
+loc450,Currie,Tasmania,Australia
+loc451,Palmerston,Northern Territory,Australia
+loc452,Alice Springs,Northern Territory,Australia
+loc453,Katherine,Northern Territory,Australia
+loc454,Tennant Creek,Northern Territory,Australia
+loc455,Nhulunbuy,Northern Territory,Australia
+loc456,Yulara,Northern Territory,Australia
+loc457,Jabiru,Northern Territory,Australia
+loc458,Elliott,Northern Territory,Australia
+loc459,Adelaide River,Northern Territory,Australia
+loc460,Pine Creek,Northern Territory,Australia
+loc461,Canberra,Australian Capital Territory,Australia
+loc462,Gungahlin,Australian Capital Territory,Australia
+loc463,Belconnen,Australian Capital Territory,Australia
+loc464,Tuggeranong,Australian Capital Territory,Australia
+loc465,Woden Valley,Australian Capital Territory,Australia
+loc466,Molonglo Valley,Australian Capital Territory,Australia
+loc467,Toronto,Ontario,Canada
+loc468,Montreal,Quebec,Canada
+loc469,Vancouver,British Columbia,Canada
+loc470,Calgary,Alberta,Canada
+loc471,Edmonton,Alberta,Canada
+loc472,Ottawa,Ontario,Canada
+loc473,Winnipeg,Manitoba,Canada
+loc474,Quebec City,Quebec,Canada
+loc475,Hamilton,Ontario,Canada
+loc476,Halifax,Nova Scotia,Canada
+loc477,Victoria,British Columbia,Canada
+loc478,London,Ontario,Canada
+loc479,Kitchener,Ontario,Canada
+loc480,St. Catharines,Ontario,Canada
+loc481,Oshawa,Ontario,Canada
+loc482,Windsor,Ontario,Canada
+loc483,Saskatoon,Saskatchewan,Canada
+loc484,Regina,Saskatchewan,Canada
+loc485,St. John's,Newfoundland and Labrador,Canada
+loc486,Sudbury,Ontario,Canada
+loc487,Kingston,Ontario,Canada
+loc488,Trois-Rivières,Quebec,Canada
+loc489,Saguenay,Quebec,Canada
+loc490,Sherbrooke,Quebec,Canada
+loc491,Moncton,New Brunswick,Canada
+loc492,Fredericton,New Brunswick,Canada
+loc493,Charlottetown,Prince Edward Island,Canada
+loc494,Yellowknife,Northwest Territories,Canada
+loc495,Whitehorse,Yukon,Canada
+loc496,Iqaluit,Nunavut,Canada
+loc497,Kelowna,British Columbia,Canada
+loc498,Abbotsford,British Columbia,Canada
+loc499,Gatineau,Quebec,Canada
+loc500,Laval,Quebec,Canada
+loc501,Longueuil,Quebec,Canada
+loc502,Richmond Hill,Ontario,Canada
+loc503,Markham,Ontario,Canada
+loc504,Vaughan,Ontario,Canada
+loc505,Burlington,Ontario,Canada
+loc506,Oakville,Ontario,Canada
+loc507,Brampton,Ontario,Canada
+loc508,Mississauga,Ontario,Canada
+loc509,Surrey,British Columbia,Canada
+loc510,Burnaby,British Columbia,Canada
+loc511,Coquitlam,British Columbia,Canada
+loc512,Delta,British Columbia,Canada
+loc513,Richmond,British Columbia,Canada
+loc514,Nanaimo,British Columbia,Canada
+loc515,Kamloops,British Columbia,Canada
+loc516,Prince George,British Columbia,Canada
+loc517,Lethbridge,Alberta,Canada
+loc518,Red Deer,Alberta,Canada
+loc519,Medicine Hat,Alberta,Canada
+loc520,Grande Prairie,Alberta,Canada
+loc521,Fort McMurray,Alberta,Canada
+loc522,Saint Albert,Alberta,Canada
+loc523,Strathcona County,Alberta,Canada
+loc524,Airdrie,Alberta,Canada
+loc525,Spruce Grove,Alberta,Canada
+loc526,Wetaskiwin,Alberta,Canada
+loc527,Brooks,Alberta,Canada
+loc528,Canmore,Alberta,Canada
+loc529,Cochrane,Alberta,Canada
+loc530,Okotoks,Alberta,Canada
+loc531,Chestermere,Alberta,Canada
+loc532,High River,Alberta,Canada
+loc533,Rocky Mountain House,Alberta,Canada
+loc534,Taber,Alberta,Canada
+loc535,Olds,Alberta,Canada
+loc536,Barrhead,Alberta,Canada
+loc537,Hinton,Alberta,Canada
+loc538,Whitecourt,Alberta,Canada
+loc539,Stettler,Alberta,Canada
+loc540,Lloydminster,Alberta,Canada
+loc541,Moose Jaw,Saskatchewan,Canada
+loc542,Prince Albert,Saskatchewan,Canada
+loc543,Swift Current,Saskatchewan,Canada
+loc544,North Battleford,Saskatchewan,Canada
+loc545,Estevan,Saskatchewan,Canada
+loc546,Yorkton,Saskatchewan,Canada
+loc547,Weyburn,Saskatchewan,Canada
+loc548,Melville,Saskatchewan,Canada
+loc549,Martensville,Saskatchewan,Canada
+loc550,Warman,Saskatchewan,Canada
+loc551,Flin Flon,Manitoba,Canada
+loc552,Thompson,Manitoba,Canada
+loc553,Portage la Prairie,Manitoba,Canada
+loc554,Steinbach,Manitoba,Canada
+loc555,Dauphin,Manitoba,Canada
+loc556,Selkirk,Manitoba,Canada
+loc557,Winkler,Manitoba,Canada
+loc558,Brandon,Manitoba,Canada
+loc559,The Pas,Manitoba,Canada
+loc560,Gimli,Manitoba,Canada
+loc561,Miramichi,New Brunswick,Canada
+loc562,Bathurst,New Brunswick,Canada
+loc563,Dieppe,New Brunswick,Canada
+loc564,Riverview,New Brunswick,Canada
+loc565,Quispamsis,New Brunswick,Canada
+loc566,Saint John,New Brunswick,Canada
+loc567,Edmundston,New Brunswick,Canada
+loc568,Campbellton,New Brunswick,Canada
+loc569,Rothesay,New Brunswick,Canada
+loc570,Sackville,New Brunswick,Canada
+loc571,Kentville,Nova Scotia,Canada
+loc572,Truro,Nova Scotia,Canada
+loc573,New Glasgow,Nova Scotia,Canada
+loc574,Sydney,Nova Scotia,Canada
+loc575,Glace Bay,Nova Scotia,Canada
+loc576,Amherst,Nova Scotia,Canada
+loc577,Bridgewater,Nova Scotia,Canada
+loc578,Wolfville,Nova Scotia,Canada
+loc579,Yarmouth,Nova Scotia,Canada
+loc580,Dartmouth,Nova Scotia,Canada
+loc581,Corner Brook,Newfoundland and Labrador,Canada
+loc582,Conception Bay South,Newfoundland and Labrador,Canada
+loc583,Mount Pearl,Newfoundland and Labrador,Canada
+loc584,Paradise,Newfoundland and Labrador,Canada
+loc585,Grand Falls-Windsor,Newfoundland and Labrador,Canada
+loc586,Gander,Newfoundland and Labrador,Canada
+loc587,Happy Valley-Goose Bay,Newfoundland and Labrador,Canada
+loc588,Labrador City,Newfoundland and Labrador,Canada
+loc589,Carbonear,Newfoundland and Labrador,Canada
+loc590,Bay Roberts,Newfoundland and Labrador,Canada
+loc591,Summerside,Prince Edward Island,Canada
+loc592,Stratford,Prince Edward Island,Canada
+loc593,Kensington,Prince Edward Island,Canada
+loc594,Montague,Prince Edward Island,Canada
+loc595,Souris,Prince Edward Island,Canada
+loc596,O'Leary,Prince Edward Island,Canada
+loc597,Cornwall,Prince Edward Island,Canada
+loc598,Georgetown,Prince Edward Island,Canada
+loc599,Borden-Carleton,Prince Edward Island,Canada
+loc600,North Rustico,Prince Edward Island,Canada
+loc601,Inuvik,Northwest Territories,Canada
+loc602,Fort Smith,Northwest Territories,Canada
+loc603,Hay River,Northwest Territories,Canada
+loc604,Norman Wells,Northwest Territories,Canada
+loc605,Rankin Inlet,Nunavut,Canada
+loc606,Pond Inlet,Nunavut,Canada
+loc607,Arviat,Nunavut,Canada
+loc608,Baker Lake,Nunavut,Canada
+loc609,Cambridge Bay,Nunavut,Canada
+loc610,Resolute,Nunavut,Canada
+loc611,Dawson City,Yukon,Canada
+loc612,Watson Lake,Yukon,Canada
+loc613,Carcross,Yukon,Canada
+loc614,Faro,Yukon,Canada
+loc615,Mayo,Yukon,Canada
+loc616,Ross River,Yukon,Canada
+loc617,Beaver Creek,Yukon,Canada
+loc618,Old Crow,Yukon,Canada
+loc619,Burwash Landing,Yukon,Canada
+loc620,Pelly Crossing,Yukon,Canada
+loc621,Charleston,South Carolina,United States
+loc622,Boise,Idaho,United States
+loc623,Des Moines,Iowa,United States
+loc624,Lincoln,Nebraska,United States
+loc625,Madison,Wisconsin,United States
+loc626,Cheyenne,Wyoming,United States
+loc627,Helena,Montana,United States
+loc628,Fargo,North Dakota,United States
+loc629,Sioux Falls,South Dakota,United States
+loc630,Burlington,Vermont,United States
+loc631,Manchester,New Hampshire,United States
+loc632,Portland,Maine,United States
+loc633,Providence,Rhode Island,United States
+loc634,Hartford,Connecticut,United States
+loc635,Albany,New York,United States
+loc636,Syracuse,New York,United States
+loc637,Rochester,New York,United States
+loc638,Buffalo,New York,United States
+loc639,Erie,Pennsylvania,United States
+loc640,Harrisburg,Pennsylvania,United States
+loc641,Wilmington,Delaware,United States
+loc642,Richmond,Virginia,United States
+loc643,Norfolk,Virginia,United States
+loc644,Chesapeake,Virginia,United States
+loc645,Virginia Beach,Virginia,United States
+loc646,Charlotte,North Carolina,United States
+loc647,Asheville,North Carolina,United States
+loc648,Winston-Salem,North Carolina,United States
+loc649,Columbia,South Carolina,United States
+loc650,Augusta,Georgia,United States
+loc651,Savannah,Georgia,United States
+loc652,Tallahassee,Florida,United States
+loc653,Gainesville,Florida,United States
+loc654,Pensacola,Florida,United States
+loc655,Mobile,Alabama,United States
+loc656,Montgomery,Alabama,United States
+loc657,Birmingham,Alabama,United States
+loc658,Huntsville,Alabama,United States
+loc659,Jackson,Mississippi,United States
+loc660,Baton Rouge,Louisiana,United States
+loc661,Shreveport,Louisiana,United States
+loc662,Little Rock,Arkansas,United States
+loc663,Springfield,Missouri,United States
+loc664,Kansas City,Kansas,United States
+loc665,Topeka,Kansas,United States
+loc666,Wichita,Kansas,United States
+loc667,Tulsa,Oklahoma,United States
+loc668,Oklahoma City,Oklahoma,United States
+loc669,Fort Smith,Arkansas,United States
+loc670,Texarkana,Texas,United States
+loc671,Fayetteville,Arkansas,United States
+loc672,Jonesboro,Arkansas,United States
+loc673,Hot Springs,Arkansas,United States
+loc674,Pine Bluff,Arkansas,United States
+loc675,Rogers,Arkansas,United States
+loc676,Springdale,Arkansas,United States
+loc677,North Little Rock,Arkansas,United States
+loc678,Conway,Arkansas,United States
+loc679,Jacksonville,Arkansas,United States
+loc680,Bentonville,Arkansas,United States
+loc681,Flagstaff,Arizona,United States
+loc682,Scottsdale,Arizona,United States
+loc683,Tempe,Arizona,United States
+loc684,Glendale,Arizona,United States
+loc685,Chandler,Arizona,United States
+loc686,Peoria,Arizona,United States
+loc687,Surprise,Arizona,United States
+loc688,Yuma,Arizona,United States
+loc689,Prescott,Arizona,United States
+loc690,Lake Havasu City,Arizona,United States
+loc691,Tucson,Arizona,United States
+loc692,Sierra Vista,Arizona,United States
+loc693,Casa Grande,Arizona,United States
+loc694,Maricopa,Arizona,United States
+loc695,Oro Valley,Arizona,United States
+loc696,Gilbert,Arizona,United States
+loc697,Goodyear,Arizona,United States
+loc698,Buckeye,Arizona,United States
+loc699,Sedona,Arizona,United States
+loc700,Kingman,Arizona,United States
